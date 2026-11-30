@@ -424,7 +424,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | – Prawo zamówień publicznych | [Dz.U. 2026 poz. 793](DU/2026/DU-2026-793.md) | 2026-06-16 | – |
 | – Prawo łowieckie | [Dz.U. 2025 poz. 539](DU/2025/DU-2025-539.md) | 2025-04-24 | – |
 
-## Rozporządzenia (531)
+## Rozporządzenia (533)
 
 | Akt | Najnowszy | Ogłoszony | Wcześniejsze od 2025 r. |
 |---|---|---|---|
@@ -677,12 +677,14 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków i szczegółowego trybu przyznawania i wypłaty płatności dla obszarów z ograniczeniami naturalnymi lub innymi szczególnymi ograniczeniami w ramach Planu Strategicznego dla Wspólnej Polityki Rolnej na lata 2023-2027 | [Dz.U. 2025 poz. 1190](DU/2025/DU-2025-1190.md) | 2025-08-28 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków i szczegółowego trybu przyznawania i wypłaty płatności ekologicznych w ramach Planu Strategicznego dla Wspólnej Polityki Rolnej na lata 2023-2027 | [Dz.U. 2025 poz. 102](DU/2025/DU-2025-102.md) | 2025-01-24 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków i szczegółowego trybu przyznawania i wypłaty płatności rolno-środowiskowo-klimatycznych w ramach Planu Strategicznego dla Wspólnej Polityki Rolnej na lata 2023-2027 | [Dz.U. 2026 poz. 1043](DU/2026/DU-2026-1043.md) | 2026-08-04 | [Dz.U. 2026 poz. 114](DU/2026/DU-2026-114.md) |
+| Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków i szczegółowego trybu przyznawania i wypłaty płatności w ramach schematów na rzecz klimatu i środowiska w ramach Planu Strategicznego dla Wspólnej Polityki Rolnej na lata 2023-2027 | [Dz.U. 2026 poz. 1570](DU/2026/DU-2026-1570.md) | 2026-11-27 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków i trybu przyznawania oraz wypłaty pomocy technicznej w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014-2020 | [Dz.U. 2026 poz. 1186](DU/2026/DU-2026-1186.md) | 2026-09-08 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków i trybu przyznawania pomocy finansowej w ramach poddziałania "Wsparcie na inwestycje zwiększające odporność ekosystemów leśnych i ich wartość dla środowiska" objętego Programem Rozwoju Obszarów Wiejskich na lata 2014-2020 | [Dz.U. 2025 poz. 763](DU/2025/DU-2025-763.md) | 2025-06-10 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków i trybu przyznawania pomocy finansowej w ramach poddziałania "Wsparcie na rzecz kosztów bieżących i aktywizacji" objętego Programem Rozwoju Obszarów Wiejskich na lata 2014-2020 | [Dz.U. 2026 poz. 1507](DU/2026/DU-2026-1507.md) | 2026-11-17 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków i trybu przyznawania pomocy finansowej w ramach poddziałania "Wsparcie na wdrażanie operacji w ramach strategii rozwoju lokalnego kierowanego przez społeczność" objętego Programem Rozwoju Obszarów Wiejskich na lata 2014-2020 | [Dz.U. 2026 poz. 782](DU/2026/DU-2026-782.md) | 2026-06-15 | [Dz.U. 2025 poz. 16](DU/2025/DU-2025-16.md) |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków i trybu przyznawania, wypłaty oraz zwrotu pomocy finansowej w ramach działania "Tworzenie grup producentów i organizacji producentów" objętego Programem Rozwoju Obszarów Wiejskich na lata 2014-2020 | [Dz.U. 2026 poz. 1322](DU/2026/DU-2026-1322.md) | 2026-10-13 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków i trybu przyznawania, wypłaty oraz zwrotu pomocy finansowej w ramach poddziałania "Płatności na rzecz rolników kwalifikujących się do systemu dla małych gospodarstw, którzy trwale przekazali swoje gospodarstwo innemu rolnikowi" objętego Programem Rozwoju Obszarów Wiejskich na lata 2014-2020 | [Dz.U. 2025 poz. 1215](DU/2025/DU-2025-1215.md) | 2025-09-03 | – |
+| Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków i trybu udzielania wsparcia finansowego z funduszy promocji produktów rolno-spożywczych | [Dz.U. 2026 poz. 1568](DU/2026/DU-2026-1568.md) | 2026-11-27 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków technicznych dla toru wyścigowego | [Dz.U. 2026 poz. 1535](DU/2026/DU-2026-1535.md) | 2026-11-20 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków uznawania gruntów za kwalifikujące się hektary | [Dz.U. 2025 poz. 757](DU/2025/DU-2025-757.md) | 2025-06-10 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie uznawania miejsc produkcji za wolne od bakterii Clavibacter sepedonicus | [Dz.U. 2025 poz. 1784](DU/2025/DU-2025-1784.md) | 2025-12-15 | – |
