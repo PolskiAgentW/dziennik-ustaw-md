@@ -2,7 +2,7 @@
 
 Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odświeżane automatycznie). Nazwa aktu pochodzi z tytułu obwieszczenia. Tekst jednolity podaje stan prawny na dzień wskazany w obwieszczeniu; zmian ogłoszonych później w nim nie ma. Teksty nieoficjalne, wiążący jest PDF.
 
-## Ustawy (417)
+## Ustawy (418)
 
 | Akt | Najnowszy | Ogłoszony | Wcześniejsze od 2025 r. |
 |---|---|---|---|
@@ -237,6 +237,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | o rozwoju lokalnym z udziałem lokalnej społeczności | [Dz.U. 2025 poz. 182](DU/2025/DU-2025-182.md) | 2025-02-12 | – |
 | o rybołówstwie morskim | [Dz.U. 2025 poz. 590](DU/2025/DU-2025-590.md) | 2025-05-06 | – |
 | o rynku mocy | [Dz.U. 2026 poz. 1400](DU/2026/DU-2026-1400.md) | 2026-10-26 | [Dz.U. 2025 poz. 610](DU/2025/DU-2025-610.md) |
+| o rynku pracy i służbach zatrudnienia | [Dz.U. 2026 poz. 1575](DU/2026/DU-2026-1575.md) | 2026-11-30 | – |
 | o rzecznikach patentowych | [Dz.U. 2026 poz. 778](DU/2026/DU-2026-778.md) | 2026-06-15 | – |
 | o Rzeczniku Małych i Średnich Przedsiębiorców | [Dz.U. 2026 poz. 461](DU/2026/DU-2026-461.md) | 2026-04-03 | – |
 | o rzemiośle | [Dz.U. 2026 poz. 46](DU/2026/DU-2026-46.md) | 2026-01-15 | – |
