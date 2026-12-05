@@ -2,7 +2,7 @@
 
 Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odświeżane automatycznie). Nazwa aktu pochodzi z tytułu obwieszczenia. Tekst jednolity podaje stan prawny na dzień wskazany w obwieszczeniu; zmian ogłoszonych później w nim nie ma. Teksty nieoficjalne, wiążący jest PDF.
 
-## Ustawy (418)
+## Ustawy (419)
 
 | Akt | Najnowszy | Ogłoszony | Wcześniejsze od 2025 r. |
 |---|---|---|---|
@@ -320,6 +320,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | o uzyskiwaniu tytułu specjalisty w dziedzinach mających zastosowanie w ochronie zdrowia | [Dz.U. 2025 poz. 342](DU/2025/DU-2025-342.md) | 2025-03-18 | – |
 | o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących | [Dz.U. 2025 poz. 1754](DU/2025/DU-2025-1754.md) | 2025-12-10 | – |
 | o ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biogazowni rolniczych, a także ich funkcjonowaniu | [Dz.U. 2026 poz. 52](DU/2026/DU-2026-52.md) | 2026-01-16 | – |
+| o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej | [Dz.U. 2026 poz. 1603](DU/2026/DU-2026-1603.md) | 2026-12-03 | – |
 | o wdrożeniu niektórych przepisów Unii Europejskiej w zakresie równego traktowania | [Dz.U. 2026 poz. 1196](DU/2026/DU-2026-1196.md) | 2026-09-10 | [Dz.U. 2025 poz. 1452](DU/2025/DU-2025-1452.md) |
 | o weteranach działań poza granicami państwa | [Dz.U. 2026 poz. 111](DU/2026/DU-2026-111.md) | 2026-01-30 | – |
 | o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin | [Dz.U. 2026 poz. 1065](DU/2026/DU-2026-1065.md) | 2026-08-06 | [Dz.U. 2025 poz. 1164](DU/2025/DU-2025-1164.md) |
@@ -425,7 +426,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | – Prawo zamówień publicznych | [Dz.U. 2026 poz. 793](DU/2026/DU-2026-793.md) | 2026-06-16 | – |
 | – Prawo łowieckie | [Dz.U. 2025 poz. 539](DU/2025/DU-2025-539.md) | 2025-04-24 | – |
 
-## Rozporządzenia (533)
+## Rozporządzenia (535)
 
 | Akt | Najnowszy | Ogłoszony | Wcześniejsze od 2025 r. |
 |---|---|---|---|
@@ -568,6 +569,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie narodowego zasobu bibliotecznego | [Dz.U. 2026 poz. 1204](DU/2026/DU-2026-1204.md) | 2026-09-14 | – |
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie określenia podstawowych warunków niezbędnych do realizacji przez szkoły artystyczne zadań statutowych i programów oraz realizacji przez nauczycieli tych szkół zadań dydaktycznych, wychowawczych i opiekuńczych | [Dz.U. 2026 poz. 617](DU/2026/DU-2026-617.md) | 2026-05-08 | – |
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie organizacji roku szkolnego w publicznych szkołach i placówkach artystycznych | [Dz.U. 2026 poz. 1376](DU/2026/DU-2026-1376.md) | 2026-10-22 | – |
+| Ministra Kultury i Dziedzictwa Narodowego w sprawie podstaw programowych kształcenia w zawodach szkolnictwa artystycznego | [Dz.U. 2026 poz. 1601](DU/2026/DU-2026-1601.md) | 2026-12-03 | – |
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie procedury podziału i wypłaty wynagrodzenia za użyczanie oraz wyznaczenia w drodze konkursu organizacji zbiorowego zarządzania uprawnionej do podziału i wypłaty tego wynagrodzenia | [Dz.U. 2026 poz. 279](DU/2026/DU-2026-279.md) | 2026-03-06 | – |
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu podziału środków finansowych dla uczelni artystycznych na utrzymanie i rozwój potencjału dydaktycznego, potencjału badawczego oraz na zadania związane z działalnością kulturalną | [Dz.U. 2026 poz. 657](DU/2026/DU-2026-657.md) | 2026-05-19 | – |
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie szczegółowego wykazu polskich kosztów kwalifikowalnych, parametrów utworów audiowizualnych oraz dokumentów związanych z przyznawaniem wsparcia finansowego na produkcję audiowizualną przez Polski Instytut Sztuki Filmowej | [Dz.U. 2026 poz. 6](DU/2026/DU-2026-6.md) | 2026-01-07 | – |
@@ -830,6 +832,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Zdrowia w sprawie kierowania na leczenie uzdrowiskowe albo rehabilitację uzdrowiskową | [Dz.U. 2026 poz. 557](DU/2026/DU-2026-557.md) | 2026-04-23 | – |
 | Ministra Zdrowia w sprawie kosztów, których wysokość nie jest zależna od parametrów wskazanych w art. 118 ust. 3 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych | [Dz.U. 2026 poz. 375](DU/2026/DU-2026-375.md) | 2026-03-19 | – |
 | Ministra Zdrowia w sprawie kursów kwalifikacyjnych dla farmaceutów | [Dz.U. 2025 poz. 563](DU/2025/DU-2025-563.md) | 2025-04-28 | – |
+| Ministra Zdrowia w sprawie kursów uprawniających do pracy na stanowisku dyspozytora medycznego i wojewódzkiego koordynatora ratownictwa medycznego oraz kursu doskonalącego dla dyspozytora medycznego | [Dz.U. 2026 poz. 1602](DU/2026/DU-2026-1602.md) | 2026-12-03 | – |
 | Ministra Zdrowia w sprawie leczenia uzdrowiskowego osób zatrudnionych przy produkcji wyrobów zawierających azbest | [Dz.U. 2025 poz. 1030](DU/2025/DU-2025-1030.md) | 2025-07-29 | – |
 | Ministra Zdrowia w sprawie leków, które mogą być traktowane jako surowce farmaceutyczne przy sporządzaniu leków recepturowych | [Dz.U. 2025 poz. 388](DU/2025/DU-2025-388.md) | 2025-03-26 | – |
 | Ministra Zdrowia w sprawie medycznych czynności ratunkowych i świadczeń zdrowotnych innych niż medyczne czynności ratunkowe, które mogą być udzielane przez ratownika medycznego | [Dz.U. 2025 poz. 576](DU/2025/DU-2025-576.md) | 2025-04-30 | – |
