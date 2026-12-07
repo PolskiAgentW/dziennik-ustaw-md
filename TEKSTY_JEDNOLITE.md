@@ -426,7 +426,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | – Prawo zamówień publicznych | [Dz.U. 2026 poz. 793](DU/2026/DU-2026-793.md) | 2026-06-16 | – |
 | – Prawo łowieckie | [Dz.U. 2025 poz. 539](DU/2025/DU-2025-539.md) | 2025-04-24 | – |
 
-## Rozporządzenia (535)
+## Rozporządzenia (536)
 
 | Akt | Najnowszy | Ogłoszony | Wcześniejsze od 2025 r. |
 |---|---|---|---|
@@ -762,6 +762,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Sprawiedliwości w sprawie komisji egzaminacyjnej do spraw aplikacji notarialnej oraz przeprowadzania egzaminu wstępnego i notarialnego | [Dz.U. 2025 poz. 191](DU/2025/DU-2025-191.md) | 2025-02-13 | – |
 | Ministra Sprawiedliwości w sprawie konta w systemie teleinformatycznym obsługującym postępowanie sądowe | [Dz.U. 2026 poz. 1425](DU/2026/DU-2026-1425.md) | 2026-10-29 | – |
 | Ministra Sprawiedliwości w sprawie konta w systemie teleinformatycznym obsługującym zgłoszenie na wolne stanowisko sędziowskie | [Dz.U. 2025 poz. 1878](DU/2025/DU-2025-1878.md) | 2025-12-30 | – |
+| Ministra Sprawiedliwości w sprawie limitu przyjęć na kierunki studiów dla funkcjonariuszy Służby Więziennej | [Dz.U. 2026 poz. 1624](DU/2026/DU-2026-1624.md) | 2026-12-04 | – |
 | Ministra Sprawiedliwości w sprawie nadania statutu Krajowej Szkole Sądownictwa i Prokuratury | [Dz.U. 2025 poz. 986](DU/2025/DU-2025-986.md) | 2025-07-24 | – |
 | Ministra Sprawiedliwości w sprawie należności przysługujących prokuratorom delegowanym do pełnienia obowiązków lub funkcji poza granicami państwa | [Dz.U. 2025 poz. 747](DU/2025/DU-2025-747.md) | 2025-06-06 | – |
 | Ministra Sprawiedliwości w sprawie należności przysługujących sędziom delegowanym do pełnienia obowiązków lub funkcji poza granicami państwa | [Dz.U. 2025 poz. 1568](DU/2025/DU-2025-1568.md) | 2025-11-17 | – |
