@@ -364,7 +364,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | o zatrudnianiu pracowników tymczasowych | [Dz.U. 2025 poz. 236](DU/2025/DU-2025-236.md) | 2025-02-26 | – |
 | o zatrudnieniu socjalnym | [Dz.U. 2025 poz. 1718](DU/2025/DU-2025-1718.md) | 2025-12-05 | [Dz.U. 2025 poz. 83](DU/2025/DU-2025-83.md) |
 | o zawodach lekarza i lekarza dentysty | [Dz.U. 2026 poz. 37](DU/2026/DU-2026-37.md) | 2026-01-13 | – |
-| o zawodach pielęgniarki i położnej | [Dz.U. 2026 poz. 15](DU/2026/DU-2026-15.md) | 2026-01-08 | – |
+| o zawodach pielęgniarki i położnej | [Dz.U. 2026 poz. 1628](DU/2026/DU-2026-1628.md) | 2026-12-07 | [Dz.U. 2026 poz. 15](DU/2026/DU-2026-15.md) |
 | o zawodzie farmaceuty | [Dz.U. 2025 poz. 608](DU/2025/DU-2025-608.md) | 2025-05-08 | – |
 | o zawodzie fizjoterapeuty | [Dz.U. 2026 poz. 584](DU/2026/DU-2026-584.md) | 2026-04-28 | – |
 | o zawodzie lekarza weterynarii i izbach lekarsko-weterynaryjnych | [Dz.U. 2026 poz. 125](DU/2026/DU-2026-125.md) | 2026-02-03 | – |
@@ -426,7 +426,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | – Prawo zamówień publicznych | [Dz.U. 2026 poz. 793](DU/2026/DU-2026-793.md) | 2026-06-16 | – |
 | – Prawo łowieckie | [Dz.U. 2025 poz. 539](DU/2025/DU-2025-539.md) | 2025-04-24 | – |
 
-## Rozporządzenia (536)
+## Rozporządzenia (541)
 
 | Akt | Najnowszy | Ogłoszony | Wcześniejsze od 2025 r. |
 |---|---|---|---|
@@ -527,11 +527,13 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Funduszy i Polityki Regionalnej w sprawie udzielania regionalnej pomocy inwestycyjnej ze środków Funduszu na rzecz Sprawiedliwej Transformacji w ramach regionalnych programów na lata 2021-2027 | [Dz.U. 2026 poz. 961](DU/2026/DU-2026-961.md) | 2026-07-17 | – |
 | Ministra Gospodarki Morskiej i Żeglugi Śródlądowej w sprawie inspekcji i audytów statku morskiego | [Dz.U. 2025 poz. 1296](DU/2025/DU-2025-1296.md) | 2025-09-26 | – |
 | Ministra Gospodarki Morskiej i Żeglugi Śródlądowej w sprawie kandydatów na przewodniczącego, zastępców przewodniczącego i egzaminatorów Centralnej Morskiej Komisji Egzaminacyjnej | [Dz.U. 2026 poz. 744](DU/2026/DU-2026-744.md) | 2026-06-09 | – |
+| Ministra Gospodarki Morskiej i Żeglugi Śródlądowej w sprawie wymiarów i okresów ochronnych organizmów morskich oraz szczegółowych warunków wykonywania rybołówstwa komercyjnego | [Dz.U. 2026 poz. 1645](DU/2026/DU-2026-1645.md) | 2026-12-08 | – |
 | Ministra Gospodarki w sprawie nadania statutu Polskiej Organizacji Turystycznej | [Dz.U. 2025 poz. 1712](DU/2025/DU-2025-1712.md) | 2025-12-05 | – |
 | Ministra Gospodarki w sprawie procedur oceny zgodności wyrobów wykorzystujących energię oraz ich oznakowania | [Dz.U. 2025 poz. 315](DU/2025/DU-2025-315.md) | 2025-03-13 | – |
 | Ministra Gospodarki w sprawie szczegółowych warunków funkcjonowania systemu gazowego | [Dz.U. 2025 poz. 1382](DU/2025/DU-2025-1382.md) | 2025-10-14 | – |
 | Ministra Gospodarki, Pracy i Polityki Społecznej w sprawie orzekania o niepełnosprawności i stopniu niepełnosprawności | [Dz.U. 2026 poz. 677](DU/2026/DU-2026-677.md) | 2026-05-25 | – |
 | Ministra Infrastruktury i Budownictwa w sprawie licencji i świadectw kwalifikacji personelu służb ruchu lotniczego | [Dz.U. 2025 poz. 155](DU/2025/DU-2025-155.md) | 2025-02-06 | – |
+| Ministra Infrastruktury i Budownictwa w sprawie przeprowadzenia procesu certyfikacji kompetencji zawodowych w transporcie drogowym oraz zabezpieczenia certyfikatu kompetencji zawodowych | [Dz.U. 2026 poz. 1647](DU/2026/DU-2026-1647.md) | 2026-12-08 | – |
 | Ministra Infrastruktury i Rozwoju w sprawie nadawania uprawnień zawodowych w zakresie szacowania nieruchomości | [Dz.U. 2025 poz. 88](DU/2025/DU-2025-88.md) | 2025-01-23 | – |
 | Ministra Infrastruktury i Rozwoju w sprawie opłaty za postępowanie kwalifikacyjne oraz wysokości wynagrodzenia członków Państwowej Komisji Kwalifikacyjnej | [Dz.U. 2025 poz. 80](DU/2025/DU-2025-80.md) | 2025-01-22 | – |
 | Ministra Infrastruktury i Rozwoju w sprawie szczegółowych warunków bezpiecznego uprawiania żeglugi przez statki morskie | [Dz.U. 2026 poz. 142](DU/2026/DU-2026-142.md) | 2026-02-09 | – |
@@ -589,6 +591,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Nauki i Szkolnictwa Wyższego w sprawie udzielania pomocy publicznej za pośrednictwem Narodowego Centrum Badań i Rozwoju | [Dz.U. 2025 poz. 783](DU/2025/DU-2025-783.md) | 2025-06-17 | – |
 | Ministra Nauki i Szkolnictwa Wyższego w sprawie warunków i trybu udzielania pomocy publicznej za pośrednictwem Narodowego Centrum Nauki | [Dz.U. 2025 poz. 185](DU/2025/DU-2025-185.md) | 2025-02-13 | – |
 | Ministra Nauki i Szkolnictwa Wyższego w sprawie wysokości wynagrodzenia przysługującego członkom instytucji, organów i zespołów oraz ekspertom i rzecznikom dyscyplinarnym działającym w systemie szkolnictwa wyższego i nauki | [Dz.U. 2026 poz. 313](DU/2026/DU-2026-313.md) | 2026-03-12 | – |
+| Ministra Nauki i Szkolnictwa Wyższego w sprawie zadań Narodowego Centrum Badań i Rozwoju związanych z realizacją badań naukowych lub prac rozwojowych na rzecz obronności i bezpieczeństwa państwa | [Dz.U. 2026 poz. 1633](DU/2026/DU-2026-1633.md) | 2026-12-07 | – |
 | Ministra Obrony Narodowej w sprawie bezpłatnego wyżywienia żołnierzy zawodowych Sił Zbrojnych Rzeczypospolitej Polskiej | [Dz.U. 2025 poz. 1395](DU/2025/DU-2025-1395.md) | 2025-10-15 | – |
 | Ministra Obrony Narodowej w sprawie dodatkowego wynagrodzenia żołnierzy zawodowych | [Dz.U. 2026 poz. 797](DU/2026/DU-2026-797.md) | 2026-06-17 | – |
 | Ministra Obrony Narodowej w sprawie dodatków do uposażenia funkcjonariuszy Służby Kontrwywiadu Wojskowego | [Dz.U. 2025 poz. 534](DU/2025/DU-2025-534.md) | 2025-04-24 | – |
@@ -692,6 +695,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie szczegółowych warunków uznawania gruntów za kwalifikujące się hektary | [Dz.U. 2025 poz. 757](DU/2025/DU-2025-757.md) | 2025-06-10 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie uznawania miejsc produkcji za wolne od bakterii Clavibacter sepedonicus | [Dz.U. 2025 poz. 1784](DU/2025/DU-2025-1784.md) | 2025-12-15 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie warunków wynagradzania za pracę i przyznawania innych świadczeń związanych z pracą pracownikom jednostek doradztwa rolniczego | [Dz.U. 2026 poz. 696](DU/2026/DU-2026-696.md) | 2026-05-28 | – |
+| Ministra Rolnictwa i Rozwoju Wsi w sprawie wymagań i sposobu postępowania przy utrzymywaniu gatunków zwierząt gospodarskich, dla których normy ochrony zostały określone w przepisach Unii Europejskiej | [Dz.U. 2026 poz. 1634](DU/2026/DU-2026-1634.md) | 2026-12-07 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie wymagań weterynaryjnych przy produkcji mięsa przeznaczonego na użytek własny | [Dz.U. 2026 poz. 1091](DU/2026/DU-2026-1091.md) | 2026-08-13 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie wymagań, jakie powinny spełniać podmioty upoważnione do stosowania oznaczeń na drewnianym materiale opakowaniowym, drewnie lub innych przedmiotach | [Dz.U. 2025 poz. 1601](DU/2025/DU-2025-1601.md) | 2025-11-24 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie wzorów środków identyfikacji dla bydła, owiec i kóz, świń, jeleniowatych, wielbłądowatych i koniowatych oraz szczegółowej specyfikacji technicznej tych środków | [Dz.U. 2025 poz. 26](DU/2025/DU-2025-26.md) | 2025-01-10 | – |
@@ -819,6 +823,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Sprawiedliwości w sprawie wysokości opłaty za udział w egzaminie komorniczym | [Dz.U. 2026 poz. 10](DU/2026/DU-2026-10.md) | 2026-01-07 | – |
 | Ministra Sprawiedliwości w sprawie wysokości opłaty za udział w egzaminie radcowskim | [Dz.U. 2025 poz. 1706](DU/2025/DU-2025-1706.md) | 2025-12-05 | – |
 | Ministra Sprawiedliwości w sprawie zakładania i prowadzenia ksiąg wieczystych w systemie teleinformatycznym | [Dz.U. 2026 poz. 1512](DU/2026/DU-2026-1512.md) | 2026-11-17 | – |
+| Ministra Sprawiedliwości w sprawie zwrotu kosztów poniesionych na ochronę prawną przez funkcjonariusza Służby Więziennej | [Dz.U. 2026 poz. 1643](DU/2026/DU-2026-1643.md) | 2026-12-08 | – |
 | Ministra Sprawiedliwości – Regulamin wewnętrznego urzędowania powszechnych jednostek organizacyjnych prokuratury | [Dz.U. 2025 poz. 753](DU/2025/DU-2025-753.md) | 2025-06-09 | – |
 | Ministra Transportu i Budownictwa w sprawie szczegółowych wymagań w stosunku do stacji przeprowadzających badania techniczne pojazdów | [Dz.U. 2026 poz. 494](DU/2026/DU-2026-494.md) | 2026-04-09 | – |
 | Ministra Transportu w sprawie warunków technicznych dozoru technicznego w zakresie projektowania, wytwarzania, eksploatacji, naprawy i modernizacji specjalistycznych urządzeń ciśnieniowych | [Dz.U. 2025 poz. 125](DU/2025/DU-2025-125.md) | 2025-01-30 | – |
