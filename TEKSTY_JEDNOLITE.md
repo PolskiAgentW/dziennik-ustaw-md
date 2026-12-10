@@ -426,7 +426,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | – Prawo zamówień publicznych | [Dz.U. 2026 poz. 793](DU/2026/DU-2026-793.md) | 2026-06-16 | – |
 | – Prawo łowieckie | [Dz.U. 2025 poz. 539](DU/2025/DU-2025-539.md) | 2025-04-24 | – |
 
-## Rozporządzenia (541)
+## Rozporządzenia (543)
 
 | Akt | Najnowszy | Ogłoszony | Wcześniejsze od 2025 r. |
 |---|---|---|---|
@@ -452,6 +452,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Edukacji Narodowej w sprawie doradztwa zawodowego | [Dz.U. 2026 poz. 1506](DU/2026/DU-2026-1506.md) | 2026-11-16 | – |
 | Ministra Edukacji Narodowej w sprawie indywidualnego obowiązkowego rocznego przygotowania przedszkolnego dzieci i indywidualnego nauczania dzieci i młodzieży | [Dz.U. 2026 poz. 1558](DU/2026/DU-2026-1558.md) | 2026-11-25 | – |
 | Ministra Edukacji Narodowej w sprawie oddziałów i szkół sportowych oraz oddziałów i szkół mistrzostwa sportowego | [Dz.U. 2026 poz. 1534](DU/2026/DU-2026-1534.md) | 2026-11-20 | – |
+| Ministra Edukacji Narodowej w sprawie warunków i sposobu organizowania nauki religii w publicznych przedszkolach i szkołach | [Dz.U. 2026 poz. 1648](DU/2026/DU-2026-1648.md) | 2026-12-09 | – |
 | Ministra Edukacji w sprawie akredytacji kształcenia ustawicznego w formach pozaszkolnych | [Dz.U. 2026 poz. 1499](DU/2026/DU-2026-1499.md) | 2026-11-16 | – |
 | Ministra Edukacji w sprawie organizacji kształcenia oraz warunków i form realizowania specjalnych działań opiekuńczo-wychowawczych w przedszkolach i szkołach specjalnych oraz w oddziałach specjalnych, zorganizowanych w podmiotach leczniczych i jednostkach pomocy społecznej | [Dz.U. 2026 poz. 1445](DU/2026/DU-2026-1445.md) | 2026-11-02 | – |
 | Ministra Energii w sprawie dotacji budżetowej przeznaczonej na finansowanie likwidacji kopalń, działań wykonywanych po zakończeniu likwidacji kopalń, naprawiania szkód wywołanych ruchem zakładu górniczego oraz zabezpieczenia kopalń sąsiednich przed zagrożeniem wodnym, gazowym oraz pożarowym | [Dz.U. 2025 poz. 1331](DU/2025/DU-2025-1331.md) | 2025-10-01 | – |
@@ -498,6 +499,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Finansów w sprawie wzorów dokumentów związanych z rejestracją w zakresie podatku od towarów i usług | [Dz.U. 2026 poz. 1152](DU/2026/DU-2026-1152.md) | 2026-09-01 | – |
 | Ministra Finansów w sprawie wzorów wniosków o udzielenie pomocy kierowanych do państw trzecich, zaktualizowanego tytułu wykonawczego, zagranicznego tytułu wykonawczego oraz zarządzenia zabezpieczenia | [Dz.U. 2025 poz. 940](DU/2025/DU-2025-940.md) | 2025-07-15 | – |
 | Ministra Finansów w sprawie właściwości organów podatkowych | [Dz.U. 2026 poz. 152](DU/2026/DU-2026-152.md) | 2026-02-11 | – |
+| Ministra Finansów w sprawie zakresu informacji wykazywanych w sprawozdaniach finansowych i skonsolidowanych sprawozdaniach finansowych wymaganych w prospekcie dla emitentów z siedzibą na terytorium Rzeczypospolitej Polskiej, dla których właściwe są polskie zasady rachunkowości | [Dz.U. 2026 poz. 1651](DU/2026/DU-2026-1651.md) | 2026-12-09 | – |
 | Ministra Finansów w sprawie zaliczenia gmin oraz miast do jednego z czterech okręgów podatkowych | [Dz.U. 2026 poz. 289](DU/2026/DU-2026-289.md) | 2026-03-09 | – |
 | Ministra Finansów w sprawie zaniechania poboru podatku dochodowego od niektórych dochodów (przychodów) związanych z kredytem hipotecznym udzielonym na cele mieszkaniowe | [Dz.U. 2025 poz. 1672](DU/2025/DU-2025-1672.md) | 2025-12-02 | – |
 | Ministra Finansów w sprawie zezwoleń na wykonywanie działalności w zakresie podatku akcyzowego | [Dz.U. 2026 poz. 898](DU/2026/DU-2026-898.md) | 2026-07-03 | – |
