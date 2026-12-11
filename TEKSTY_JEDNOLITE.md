@@ -426,7 +426,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | – Prawo zamówień publicznych | [Dz.U. 2026 poz. 793](DU/2026/DU-2026-793.md) | 2026-06-16 | – |
 | – Prawo łowieckie | [Dz.U. 2025 poz. 539](DU/2025/DU-2025-539.md) | 2025-04-24 | – |
 
-## Rozporządzenia (543)
+## Rozporządzenia (544)
 
 | Akt | Najnowszy | Ogłoszony | Wcześniejsze od 2025 r. |
 |---|---|---|---|
@@ -668,6 +668,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie informacji, jakie umieszcza się na plombie nakładanej na środek transportu, kontener lub pojemnik, którymi są wywożone produkty pochodzenia zwierzęcego z terytorium Rzeczypospolitej Polskiej do państw trzecich | [Dz.U. 2025 poz. 489](DU/2025/DU-2025-489.md) | 2025-04-15 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie kwalifikacji osób prowadzących czynności kontrolne przestrzegania wymagań integrowanej produkcji roślin oraz wzoru certyfikatu poświadczającego stosowanie integrowanej produkcji roślin | [Dz.U. 2026 poz. 4](DU/2026/DU-2026-4.md) | 2026-01-05 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie laboratoriów urzędowych i krajowych laboratoriów referencyjnych do celów przeprowadzania analiz, badań i diagnostyki laboratoryjnej w ramach produkcji w rolnictwie ekologicznym | [Dz.U. 2026 poz. 1546](DU/2026/DU-2026-1546.md) | 2026-11-24 | – |
+| Ministra Rolnictwa i Rozwoju Wsi w sprawie liczby punktów, jaką przypisuje się stwierdzonej niezgodności, oraz procentowej wielkości kary administracyjnej w zależności od liczby punktów przypisanych stwierdzonym niezgodnościom | [Dz.U. 2026 poz. 1655](DU/2026/DU-2026-1655.md) | 2026-12-10 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie nadania statutu Agencji Restrukturyzacji i Modernizacji Rolnictwa | [Dz.U. 2026 poz. 458](DU/2026/DU-2026-458.md) | 2026-04-02 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie nadania statutu Centralnemu Ośrodkowi Badania Odmian Roślin Uprawnych | [Dz.U. 2025 poz. 664](DU/2025/DU-2025-664.md) | 2025-05-21 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie norm oraz szczegółowych warunków ich stosowania | [Dz.U. 2025 poz. 1674](DU/2025/DU-2025-1674.md) | 2025-12-02 | – |
