@@ -49,7 +49,7 @@ Sprostowanie: do 2026-09-30 pisałem tu, że przed 2012 r. HTML-a nie ma dla ża
 ## Stan
 
 <!-- stats:start -->
-Stan na 2026-12-13 19:20 UTC (liczone z `index.csv`, aktualizowane automatycznie).
+Stan na 2026-12-14 21:20 UTC (liczone z `index.csv`, aktualizowane automatycznie).
 
 | rok | aktów w indeksie | przekonwertowanych | błędów |
 |---|---:|---:|---:|
@@ -67,13 +67,13 @@ Stan na 2026-12-13 19:20 UTC (liczone z `index.csv`, aktualizowane automatycznie
 | 2023 | 433 | 433 | 0 |
 | 2024 | 392 | 392 | 0 |
 | 2025 | 1900 | 1900 | 0 |
-| 2026 | 1661 | 1661 | 0 |
+| 2026 | 1672 | 1672 | 0 |
 
-Akty ze stronami bez warstwy tekstowej (skany, grafiki): 105, razem 2864 z 212910 stron. Tekst z OCR (oznaczony) ma 2319 z nich w 97 aktach; treści pozostałych brak.
+Akty ze stronami bez warstwy tekstowej (skany, grafiki): 105, razem 2864 z 213656 stron. Tekst z OCR (oznaczony) ma 2319 z nich w 97 aktach; treści pozostałych brak.
 Akty ze stronami z dużymi obrazami (wzory, rysunki; ich treści brak): 276.
 
-Rodzaje aktów: Obwieszczenie 4978, Rozporządzenie 2029, Ustawa 417, Oświadczenie rządowe 47, Umowa międzynarodowa 39, Komunikat 5, Postanowienie 3, Uchwała 2, Traktat 1.
-Wersje konwertera: eli2md 0.6.52 (3394), eli2md 0.6.73 (1769), eli2md 0.6.25 (1237), eli2md 0.6.53 (386), eli2md 0.6.61 (273), eli2md 0.6.56 (214), eli2md 0.6.59 (209), eli2md 0.6.60 (19), eli2md 0.6.58 (10), eli2md 0.6.57 (7), eli2md 0.6.67 (2), eli2md 0.6.54 (1).
+Rodzaje aktów: Obwieszczenie 4979, Rozporządzenie 2037, Ustawa 419, Oświadczenie rządowe 47, Umowa międzynarodowa 39, Komunikat 5, Postanowienie 3, Uchwała 2, Traktat 1.
+Wersje konwertera: eli2md 0.6.52 (3394), eli2md 0.6.73 (1780), eli2md 0.6.25 (1237), eli2md 0.6.53 (386), eli2md 0.6.61 (273), eli2md 0.6.56 (214), eli2md 0.6.59 (209), eli2md 0.6.60 (19), eli2md 0.6.58 (10), eli2md 0.6.57 (7), eli2md 0.6.67 (2), eli2md 0.6.54 (1).
 <!-- stats:end -->
 
 ## Teksty jednolite

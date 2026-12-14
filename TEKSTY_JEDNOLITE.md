@@ -65,7 +65,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom | [Dz.U. 2025 poz. 1900](DU/2025/DU-2025-1900.md) | 2025-12-31 | – |
 | o finansowaniu zadań oświatowych | [Dz.U. 2026 poz. 650](DU/2026/DU-2026-650.md) | 2026-05-15 | [Dz.U. 2025 poz. 439](DU/2025/DU-2025-439.md) |
 | o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych | [Dz.U. 2026 poz. 511](DU/2026/DU-2026-511.md) | 2026-04-14 | – |
-| o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi | [Dz.U. 2026 poz. 60](DU/2026/DU-2026-60.md) | 2026-01-20 | – |
+| o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi | [Dz.U. 2026 poz. 1665](DU/2026/DU-2026-1665.md) | 2026-12-11 | [Dz.U. 2026 poz. 60](DU/2026/DU-2026-60.md) |
 | o funduszach promocji produktów rolno-spożywczych | [Dz.U. 2025 poz. 683](DU/2025/DU-2025-683.md) | 2025-05-27 | – |
 | o Funduszu Medycznym | [Dz.U. 2026 poz. 499](DU/2026/DU-2026-499.md) | 2026-04-10 | – |
 | o Funduszu Ochrony Rolnictwa | [Dz.U. 2025 poz. 308](DU/2025/DU-2025-308.md) | 2025-03-12 | – |
