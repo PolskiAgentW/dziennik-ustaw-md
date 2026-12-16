@@ -426,7 +426,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | – Prawo zamówień publicznych | [Dz.U. 2026 poz. 793](DU/2026/DU-2026-793.md) | 2026-06-16 | – |
 | – Prawo łowieckie | [Dz.U. 2025 poz. 539](DU/2025/DU-2025-539.md) | 2025-04-24 | – |
 
-## Rozporządzenia (544)
+## Rozporządzenia (547)
 
 | Akt | Najnowszy | Ogłoszony | Wcześniejsze od 2025 r. |
 |---|---|---|---|
@@ -583,6 +583,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie zakresu zadań objętych mecenatem państwa, udzielania dotacji celowej na zadania nim objęte oraz udzielania dofinansowań podmiotom prowadzącym działalność w dziedzinie kultury i ochrony dziedzictwa narodowego | [Dz.U. 2025 poz. 1532](DU/2025/DU-2025-1532.md) | 2025-11-07 | – |
 | Ministra Kultury w sprawie konkursu na dyrektora Polskiego Instytutu Sztuki Filmowej | [Dz.U. 2026 poz. 579](DU/2026/DU-2026-579.md) | 2026-04-28 | – |
 | Ministra Kultury, Dziedzictwa Narodowego i Sportu w sprawie badań jakości kształcenia artystycznego w szkołach artystycznych | [Dz.U. 2025 poz. 158](DU/2025/DU-2025-158.md) | 2025-02-06 | – |
+| Ministra Kultury, Dziedzictwa Narodowego i Sportu w sprawie szczegółowych kwalifikacji wymaganych od nauczycieli szkół artystycznych i placówek artystycznych | [Dz.U. 2026 poz. 1673](DU/2026/DU-2026-1673.md) | 2026-12-14 | – |
 | Ministra Nauki i Szkolnictwa Wyższego w sprawie dokumentów wydawanych w związku z przebiegiem lub ukończeniem studiów podyplomowych i kształcenia specjalistycznego | [Dz.U. 2025 poz. 1464](DU/2025/DU-2025-1464.md) | 2025-10-24 | – |
 | Ministra Nauki i Szkolnictwa Wyższego w sprawie ewaluacji jakości działalności naukowej | [Dz.U. 2026 poz. 1346](DU/2026/DU-2026-1346.md) | 2026-10-16 | – |
 | Ministra Nauki i Szkolnictwa Wyższego w sprawie pomocy de minimis w ramach programu "Wsparcie dla czasopism naukowych" | [Dz.U. 2025 poz. 829](DU/2025/DU-2025-829.md) | 2025-06-25 | – |
@@ -799,6 +800,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Sprawiedliwości w sprawie sposobu przechowywania dotychczasowych rejestrów i przekazywania akt rejestrowych oraz wydawania z nich odpisów, wyciągów i zaświadczeń | [Dz.U. 2025 poz. 886](DU/2025/DU-2025-886.md) | 2025-07-04 | – |
 | Ministra Sprawiedliwości w sprawie sposobu realizacji zadań związanych ze współpracą prokuratury z organizacjami międzynarodowymi lub ponadnarodowymi działającymi na podstawie umów międzynarodowych | [Dz.U. 2025 poz. 872](DU/2025/DU-2025-872.md) | 2025-07-02 | – |
 | Ministra Sprawiedliwości w sprawie sposobu składania zgłoszeń, sposobu i trybu komunikacji ze zgłaszającym oraz sposobu i trybu weryfikacji dołączonych do zgłoszenia dokumentów | [Dz.U. 2026 poz. 616](DU/2026/DU-2026-616.md) | 2026-05-08 | – |
+| Ministra Sprawiedliwości w sprawie sposobu wnoszenia pism procesowych za pośrednictwem systemu teleinformatycznego obsługującego postępowanie sądowe | [Dz.U. 2026 poz. 1679](DU/2026/DU-2026-1679.md) | 2026-12-14 | – |
 | Ministra Sprawiedliwości w sprawie stanowisk służbowych oraz stopni funkcjonariuszy Służby Więziennej | [Dz.U. 2026 poz. 181](DU/2026/DU-2026-181.md) | 2026-02-18 | – |
 | Ministra Sprawiedliwości w sprawie stanowisk służbowych, na których funkcjonariusze Służby Więziennej nie mają obowiązku noszenia umundurowania i wyposażenia polowego | [Dz.U. 2026 poz. 153](DU/2026/DU-2026-153.md) | 2026-02-11 | [Dz.U. 2025 poz. 506](DU/2025/DU-2025-506.md) |
 | Ministra Sprawiedliwości w sprawie stypendium aplikantów Krajowej Szkoły Sądownictwa i Prokuratury | [Dz.U. 2026 poz. 594](DU/2026/DU-2026-594.md) | 2026-04-30 | [Dz.U. 2025 poz. 1586](DU/2025/DU-2025-1586.md) |
@@ -819,6 +821,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Sprawiedliwości w sprawie utworzenia w prokuraturach okręgowych i prokuraturach rejonowych komórek organizacyjnych do spraw wojskowych, ustalenia ich siedzib i obszarów właściwości | [Dz.U. 2025 poz. 587](DU/2025/DU-2025-587.md) | 2025-05-05 | – |
 | Ministra Sprawiedliwości w sprawie utworzenia Wydziałów Zamiejscowych Departamentu do Spraw Przestępczości Zorganizowanej i Korupcji Prokuratury Krajowej, prokuratur regionalnych, okręgowych i rejonowych oraz ustalenia ich siedzib i obszarów właściwości | [Dz.U. 2026 poz. 351](DU/2026/DU-2026-351.md) | 2026-03-17 | [Dz.U. 2025 poz. 415](DU/2025/DU-2025-415.md) |
 | Ministra Sprawiedliwości w sprawie warunków wynagradzania pracowników Krajowej Szkoły Sądownictwa i Prokuratury | [Dz.U. 2026 poz. 892](DU/2026/DU-2026-892.md) | 2026-07-03 | – |
+| Ministra Sprawiedliwości w sprawie wniosku o udzielenie informacji lub udostępnienie danych osobowych o osobie obecnie lub uprzednio pozbawionej wolności | [Dz.U. 2026 poz. 1677](DU/2026/DU-2026-1677.md) | 2026-12-14 | – |
 | Ministra Sprawiedliwości w sprawie wykazu zakładów leczniczych, w tym psychiatrycznych, przeznaczonych do wykonywania tymczasowego aresztowania oraz warunków zabezpieczenia tych zakładów | [Dz.U. 2025 poz. 4](DU/2025/DU-2025-4.md) | 2025-01-03 | – |
 | Ministra Sprawiedliwości w sprawie wynagrodzenia za czynności tłumacza przysięgłego | [Dz.U. 2025 poz. 312](DU/2025/DU-2025-312.md) | 2025-03-13 | – |
 | Ministra Sprawiedliwości w sprawie wysokości opłaty egzaminacyjnej za udział w egzaminie notarialnym | [Dz.U. 2026 poz. 63](DU/2026/DU-2026-63.md) | 2026-01-21 | – |

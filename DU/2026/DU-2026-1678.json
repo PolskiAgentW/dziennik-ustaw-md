@@ -1,0 +1,2685 @@
+{
+ "eli": "DU/2026/1678",
+ "title": "Rozporządzenie Ministra Energii z dnia 9 grudnia 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać sieci gazowe i ich usytuowanie",
+ "converter": "eli2md 0.6.73",
+ "source_pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1678/text.pdf",
+ "body": [
+  {
+   "type": "text",
+   "text": "ROZPORZĄDZENIE"
+  },
+  {
+   "type": "text",
+   "text": "MINISTRA ENERGII[^1]"
+  },
+  {
+   "type": "text",
+   "text": "z dnia 9 grudnia 2026 r."
+  },
+  {
+   "type": "text",
+   "text": "w sprawie warunków technicznych, jakim powinny odpowiadać sieci gazowe i ich usytuowanie[^2]"
+  },
+  {
+   "type": "text",
+   "text": "Na podstawie art. 7 ust. 2 pkt 2 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605, 646, 1161 i 1347) zarządza się, co następuje:"
+  },
+  {
+   "type": "heading",
+   "label": "Rozdział 1",
+   "text": "Przepisy ogólne"
+  },
+  {
+   "type": "par",
+   "num": "1",
+   "path": "par_1",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_1/ust_1",
+     "text": "Przepisy rozporządzenia stosuje się przy projektowaniu, budowie i przebudowie sieci gazowych służących do transportu gazu, a także przy sytuowaniu innych obiektów budowlanych względem gazociągu, z zastrzeżeniem ust. 2.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_1/ust_2",
+     "text": "Przepisów rozporządzenia nie stosuje się do:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_1/ust_2/pkt_1",
+       "text": "doświadczalnych sieci gazowych;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_1/ust_2/pkt_2",
+       "text": "gazociągów podmorskich oraz gazociągów zlokalizowanych nad powierzchnią wód morskich.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "2",
+   "path": "par_2",
+   "text": "Użyte w rozporządzeniu określenia oznaczają:",
+   "children": [
+    {
+     "type": "pkt",
+     "num": "1",
+     "path": "par_2/pkt_1",
+     "text": "agregat sprężarkowy – zespół silnika i sprężarki gazu wraz z układem sterowania agregatem;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "2",
+     "path": "par_2/pkt_2",
+     "text": "ciśnienie – nadciśnienie gazu w obiekcie sieci gazowej mierzone w warunkach statycznych;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "3",
+     "path": "par_2/pkt_3",
+     "text": "ciśnienie robocze (OP) – ciśnienie występujące w obiekcie sieci gazowej w normalnych warunkach roboczych;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "4",
+     "path": "par_2/pkt_4",
+     "text": "gaz – gaz ziemny oraz inne rodzaje gazu palnego, a także ich mieszaniny, dostarczane za pomocą sieci gazowej;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "5",
+     "path": "par_2/pkt_5",
+     "text": "gazociąg – rurociąg wraz z wyposażeniem, służący do transportu gazu, ułożony na zewnątrz stacji gazowych, tłoczni gazu, magazynów gazu, obiektów wydobywających, wytwarzających, magazynujących lub użytkujących gaz;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "6",
+     "path": "par_2/pkt_6",
+     "text": "gazociąg zasilający – gazociąg o maksymalnym ciśnieniu roboczym (MOP) do 1,6 MPa włącznie, do którego są podłączone przyłącza gazowe;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "7",
+     "path": "par_2/pkt_7",
+     "text": "instalacja do nawaniania gazu – zespół urządzeń wraz z orurowaniem, armaturą i podłączonymi zbiornikami, służący do wprowadzania środka nawaniającego do gazu;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "8",
+     "path": "par_2/pkt_8",
+     "text": "klasa lokalizacji – klasyfikację terenu, w którym jest lokalizowany gazociąg, ocenianą według stopnia urbanizacji terenu oraz uzbrojenia terenu;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "9",
+     "path": "par_2/pkt_9",
+     "text": "magazyn gazu – zbiornik ciśnieniowy, zbiornik kriogeniczny gazu lub podziemny bezzbiornikowy magazyn gazu, o którym mowa w ustawie z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2026 r. poz. 69), wraz z urządzeniami do zatłaczania i odbioru gazu, redukcji ciśnienia, pomiarów oraz osuszania i podgrzewania gazu;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "10",
+     "path": "par_2/pkt_10",
+     "text": "maksymalne ciśnienie robocze (MOP) – maksymalne ciśnienie gazu, przy którym sieć gazowa może pracować w sposób ciągły przy braku zakłóceń w urządzeniach i przepływie gazu;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "11",
+     "path": "par_2/pkt_11",
+     "text": "obiekty sieci gazowej – gazociągi, przyłącza gazowe, tłocznie gazu, stacje gazowe oraz magazyny gazu wraz z układami rurowymi i inne instalacje towarzyszące;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "12",
+     "path": "par_2/pkt_12",
+     "text": "obudowy – budynki, kontenery, szafki, odpowiednio tłoczni gazu, stacji gazowych, zespołów gazowych na przyłączu i punktów gazowych, stanowiące przestrzeń wydzieloną przegrodami, w której umieszczono zasadnicze i pomocnicze układy funkcjonalne;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "13",
+     "path": "par_2/pkt_13",
+     "text": "operator sieci gazowej – podmiot wykonujący działalność gospodarczą co najmniej w jednym z zakresów: skraplania, regazyfikacji, magazynowania, przesyłania lub dystrybucji gazu;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "14",
+     "path": "par_2/pkt_14",
+     "text": "pas eksploatacyjny – obszar niezbędny do prowadzenia czynności eksploatacyjnych gazociągu oraz towarzyszącej infrastruktury technicznej, wyznaczony przez operatora sieci gazowej po obu stronach osi gazociągu, którego linia środkowa pokrywa się z osią gazociągu;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "15",
+     "path": "par_2/pkt_15",
+     "text": "przyłącze gazowe – odcinek gazociągu od gazociągu zasilającego do armatury odcinającej służący do przyłączania instalacji gazowej, którego częścią może być zespół gazowy, w tym punkt gazowy lub stacja gazowa;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "16",
+     "path": "par_2/pkt_16",
+     "text": "punkt gazowy – zespół gazowy na przyłączu spełniający co najmniej jedną z funkcji: redukcji ciśnienia gazu lub pomiaru ilości gazu, o strumieniu przepływającego gazu do 60 m³/h włącznie i o maksymalnym ciśnieniu roboczym (MOP) na wejściu do 0,5 MPa włącznie;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "17",
+     "path": "par_2/pkt_17",
+     "text": "rura osłonowa – rurę zamontowaną w celu ochrony umieszczonego w niej gazociągu przed uszkodzeniem mechanicznym;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "18",
+     "path": "par_2/pkt_18",
+     "text": "sieć gazowa – obiekty sieci gazowej połączone i współpracujące ze sobą, służące do transportu gazu;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "19",
+     "path": "par_2/pkt_19",
+     "text": "skrzyżowanie – miejsce, w którym gazociąg przebiega pod lub nad budowlanymi obiektami liniowymi lub obiektami terenowymi, takimi jak rzeka, kanał lub grobla;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "20",
+     "path": "par_2/pkt_20",
+     "text": "stacja gazowa – zespół urządzeń lub obiekt budowlany, spełniający co najmniej jedną z funkcji: redukcji, regulacji, uzdatnienia, pomiarów lub rozdziału strumienia gazu, z wyłączeniem zespołu gazowego na przyłączu;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "21",
+     "path": "par_2/pkt_21",
+     "text": "strefa kontrolowana – obszar wyznaczony po obu stronach osi gazociągu, którego linia środkowa pokrywa się z osią gazociągu, niezbędny do zapewnienia bezpieczeństwa, trwałości i prawidłowego użytkowania gazociągu;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "22",
+     "path": "par_2/pkt_22",
+     "text": "system redukcji ciśnienia – układ zawierający reduktor lub zespół reduktorów, zapewniający utrzymanie ciśnienia w wymaganych granicach;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "23",
+     "path": "par_2/pkt_23",
+     "text": "system sterowania ciśnieniem – układ obejmujący systemy redukcji ciśnienia, system ciśnieniowego bezpieczeństwa oraz system zdalnego monitorowania i sterowania ciśnieniem wylotowym ze stacji gazowej;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "24",
+     "path": "par_2/pkt_24",
+     "text": "tłocznia gazu – zespół urządzeń lub obiekt budowlany, służący do sprężania i regulacji strumienia gazu wraz z instalacjami zasilającymi i pomocniczymi, spełniający oddzielnie lub równocześnie funkcje przetłaczania gazu lub podwyższania ciśnienia gazu;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "25",
+     "path": "par_2/pkt_25",
+     "text": "układ sterowania tłocznią gazu – układ nadzorowania uruchamiania, kontrolowania pracy i zabezpieczenia tłoczni gazu wraz z układami sterowania agregatami sprężarkowymi;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "26",
+     "path": "par_2/pkt_26",
+     "text": "zakład górniczy wydobywający gaz ziemny – zakład górniczy w rozumieniu art. 6 ust. 1 pkt 18 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze, wydobywający gaz ziemny, a także obiekty budowlane i technologiczne oraz związane z nimi obiekty i urządzenia przeróbcze służące bezpośrednio do wydobywania gazu ziemnego ze złoża lub jego uzdatniania;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "27",
+     "path": "par_2/pkt_27",
+     "text": "zawór szybkozamykający – urządzenie służące do szybkiego zamknięcia przepływu gazu, jeżeli monitorowane ciśnienie przekracza zadane wartości;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "28",
+     "path": "par_2/pkt_28",
+     "text": "zawór zwrotny – armaturę zabezpieczającą gazociągi i urządzenia gazowe, zapewniającą jednokierunkowy przepływ gazu lub zapobiegającą przepływowi wstecznemu gazu;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "29",
+     "path": "par_2/pkt_29",
+     "text": "zespół gazowy na przyłączu – zespół urządzeń wchodzący w skład przyłącza gazowego, spełniający co najmniej jedną z funkcji: redukcji ciśnienia lub pomiaru ilości gazu o strumieniu gazu do 200 m³/h włącznie, o maksymalnym ciśnieniu roboczym (MOP) na wejściu powyżej 0,5 MPa do 1,6 MPa włącznie lub o strumieniu gazu do 300 m³/h włącznie o maksymalnym ciśnieniu roboczym (MOP) na wejściu do 0,5 MPa włącznie.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "3",
+   "path": "par_3",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_3/ust_1",
+     "text": "Sieć gazową należy projektować, budować, a także dokonywać jej przebudowy w sposób zapewniający jej bezpieczne użytkowanie i utrzymanie oraz transport gazu w ilościach wynikających z bieżącego i planowanego zapotrzebowania na gaz.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_3/ust_2",
+     "text": "Przy projektowaniu, budowie i przebudowie sieci gazowej należy uwzględnić warunki geologiczne, geotechniczne i hydrologiczne, wymagania bezpieczeństwa i higieny pracy, ochrony przeciwpożarowej, ochrony środowiska i ochrony zabytków, a także infrastrukturę i zabudowę terenu oraz właściwości fizykochemiczne zastosowanego gazu.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "label": "Rozdział 2",
+   "text": "Gazociągi"
+  },
+  {
+   "type": "par",
+   "num": "4",
+   "path": "par_4",
+   "text": "Gazociągi dzieli się według:",
+   "children": [
+    {
+     "type": "pkt",
+     "num": "1",
+     "path": "par_4/pkt_1",
+     "text": "maksymalnego ciśnienia roboczego (MOP) na:",
+     "children": [
+      {
+       "type": "lit",
+       "num": "a",
+       "path": "par_4/pkt_1/lit_a",
+       "text": "gazociągi niskiego ciśnienia – do 10,0 kPa włącznie,",
+       "children": []
+      },
+      {
+       "type": "lit",
+       "num": "b",
+       "path": "par_4/pkt_1/lit_b",
+       "text": "gazociągi średniego ciśnienia – powyżej 10,0 kPa do 0,5 MPa włącznie,",
+       "children": []
+      },
+      {
+       "type": "lit",
+       "num": "c",
+       "path": "par_4/pkt_1/lit_c",
+       "text": "gazociągi podwyższonego średniego ciśnienia – powyżej 0,5 MPa do 1,6 MPa włącznie,",
+       "children": []
+      },
+      {
+       "type": "lit",
+       "num": "d",
+       "path": "par_4/pkt_1/lit_d",
+       "text": "gazociągi wysokiego ciśnienia – powyżej 1,6 MPa;",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "pkt",
+     "num": "2",
+     "path": "par_4/pkt_2",
+     "text": "stosowanych materiałów na:",
+     "children": [
+      {
+       "type": "lit",
+       "num": "a",
+       "path": "par_4/pkt_2/lit_a",
+       "text": "gazociągi stalowe,",
+       "children": []
+      },
+      {
+       "type": "lit",
+       "num": "b",
+       "path": "par_4/pkt_2/lit_b",
+       "text": "gazociągi z tworzyw sztucznych,",
+       "children": []
+      },
+      {
+       "type": "lit",
+       "num": "c",
+       "path": "par_4/pkt_2/lit_c",
+       "text": "gazociągi kompozytowe.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "5",
+   "path": "par_5",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_5/ust_1",
+     "text": "Przedsiębiorstwo energetyczne, w uzgodnieniu z projektantem gazociągu, na podstawie istniejącego zagospodarowania terenu oraz miejscowych planów zagospodarowania przestrzennego zalicza teren, na którym będzie budowany gazociąg, do odpowiedniej klasy lokalizacji. Kwalifikacja ta obowiązuje w całym okresie użytkowania gazociągu.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_5/ust_2",
+     "text": "Teren o zabudowie budynkami zamieszkania zbiorowego oraz obiektami użyteczności publicznej, o zabudowie jednorodzinnej lub wielorodzinnej, o intensywnym ruchu kołowym lub rozwiniętej infrastrukturze i tereny górnicze w rozumieniu art. 6 ust. 1 pkt 15 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze zalicza się do pierwszej klasy lokalizacji.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_5/ust_3",
+     "text": "Teren o zabudowie jednorodzinnej i zabudowie zagrodowej, zabudowie budynkami rekreacji indywidualnej, a także niezbędnej dla nich infrastrukturze zalicza się do drugiej klasy lokalizacji.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "4",
+     "path": "par_5/ust_4",
+     "text": "Teren niezabudowany oraz teren, na którym znajdują się tylko pojedyncze budynki mieszkalne, gospodarcze i inwentarskie oraz niezbędna dla nich infrastruktura, zalicza się do trzeciej klasy lokalizacji.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "6",
+   "path": "par_6",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_6/ust_1",
+     "text": "Długość tunelu, w którym sytuuje się gazociągi, nie może przekraczać 500,0 m.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_6/ust_2",
+     "text": "Kanały i inne obudowane przestrzenie, w których są usytuowane gazociągi, należy wentylować lub wypełniać piaskiem albo innym materiałem niepalnym, chyba że na gazociągu została zamontowana rura osłonowa.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_6/ust_3",
+     "text": "Gazociągi układane w miejscach narażonych na ryzyko ich przemieszczania należy zabezpieczyć przed szkodliwym oddziaływaniem przemieszczania się gruntu.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "4",
+     "path": "par_6/ust_4",
+     "text": "Przy przekraczaniu gazociągu przez przeszkody terenowe i obiekty budowlane należy uwzględnić niebezpieczeństwo wynikające z warunków przekroczenia i wzajemnego oddziaływania tych obiektów.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "5",
+     "path": "par_6/ust_5",
+     "text": "Trasę gazociągu i armaturę należy oznakować trwale w terenie.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "6",
+     "path": "par_6/ust_6",
+     "text": "Dopuszcza się lokalizowanie gazociągów:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_6/ust_6/pkt_1",
+       "text": "w drogowych obiektach inżynierskich, w tym na obiektach mostowych;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_6/ust_6/pkt_2",
+       "text": "na terenach leśnych, górzystych, podmokłych lub bagnistych, pokrytych wodami powierzchniowymi oraz nad innymi przeszkodami terenowymi.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "7",
+   "path": "par_7",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_7/ust_1",
+     "text": "Na okres użytkowania gazociągów należy wyznaczyć strefy kontrolowane i pasy eksploatacyjne.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_7/ust_2",
+     "text": "W strefach kontrolowanych należy kontrolować wszelkie działania, które mogłyby spowodować uszkodzenie gazociągu lub mieć inny negatywny wpływ na jego użytkowanie i funkcjonowanie.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_7/ust_3",
+     "text": "Wszelkie prace w strefach kontrolowanych mogą być prowadzone tylko po wcześniejszym uzgodnieniu sposobu ich wykonania z właściwym operatorem sieci gazowej, a jeżeli operator nie został wyznaczony – z właścicielem gazociągu.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "4",
+     "path": "par_7/ust_4",
+     "text": "W strefach kontrolowanych nie można:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_7/ust_4/pkt_1",
+       "text": "wznosić obiektów budowlanych;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_7/ust_4/pkt_2",
+       "text": "urządzać składów i magazynów;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "3",
+       "path": "par_7/ust_4/pkt_3",
+       "text": "podejmować działań mogących spowodować uszkodzenia gazociągu podczas jego użytkowania.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "5",
+     "path": "par_7/ust_5",
+     "text": "Przepisów ust. 4 nie stosuje się do lokalizowania w strefie kontrolowanej obiektów liniowych i urządzeń budowlanych, o których mowa w ust. 10 i 11, § 8–12 i § 15.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "6",
+     "path": "par_7/ust_6",
+     "text": "W strefach kontrolowanych nie mogą rosnąć drzewa w odległości mniejszej niż 2,0 m od gazociągów o średnicy do DN 300 włącznie i 3,0 m od gazociągów o średnicy większej niż DN 300, licząc od zewnętrznej ścianki gazociągu do pni drzew. Nie dotyczy to stref kontrolowanych dla gazociągów budowanych za pomocą metod bezwykopowych, ułożonych poniżej poziomu systemu korzeniowego drzew.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "7",
+     "path": "par_7/ust_7",
+     "text": "Szerokość stref kontrolowanych wynosi dla gazociągów o maksymalnym ciśnieniu roboczym (MOP):",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_7/ust_7/pkt_1",
+       "text": "do 0,5 MPa włącznie – 1,0 m;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_7/ust_7/pkt_2",
+       "text": "powyżej 0,5 MPa do 1,6 MPa włącznie – 2,0 m;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "3",
+       "path": "par_7/ust_7/pkt_3",
+       "text": "powyżej 1,6 MPa oraz o średnicy nominalnej:",
+       "children": [
+        {
+         "type": "lit",
+         "num": "a",
+         "path": "par_7/ust_7/pkt_3/lit_a",
+         "text": "do DN 150 włącznie – 4,0 m,",
+         "children": []
+        },
+        {
+         "type": "lit",
+         "num": "b",
+         "path": "par_7/ust_7/pkt_3/lit_b",
+         "text": "powyżej DN 150 do DN 300 włącznie – 6,0 m,",
+         "children": []
+        },
+        {
+         "type": "lit",
+         "num": "c",
+         "path": "par_7/ust_7/pkt_3/lit_c",
+         "text": "powyżej DN 300 do DN 500 włącznie – 8,0 m,",
+         "children": []
+        },
+        {
+         "type": "lit",
+         "num": "d",
+         "path": "par_7/ust_7/pkt_3/lit_d",
+         "text": "powyżej DN 500 – 12,0 m.",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "8",
+     "path": "par_7/ust_8",
+     "text": "Szerokość pasa eksploatacyjnego wynosi dla gazociągów o maksymalnym ciśnieniu roboczym (MOP):",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_7/ust_8/pkt_1",
+       "text": "do 1,6 MPa włącznie – niewięcej niż szerokość strefy kontrolowanej;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_7/ust_8/pkt_2",
+       "text": "powyżej 1,6 MPa i średnicy nominalnej do DN 150 włącznie – niewięcej niż 4,0 m;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "3",
+       "path": "par_7/ust_8/pkt_3",
+       "text": "powyżej 1,6 MPa i średnicy nominalnej powyżej DN 150 – niewięcej niż 6,0 m.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "9",
+     "path": "par_7/ust_9",
+     "text": "W przypadkach uzasadnionych koniecznością zapewnienia bezpieczeństwa, trwałości i prawidłowego użytkowania gazociągu dopuszcza się zwiększenie szerokości pasa eksploatacyjnego w celu zapewnienia dostępu do towarzyszącej infrastruktury technicznej. Zwiększona szerokość pasa eksploatacyjnego nie może przekraczać szerokości strefy kontrolowanej, o której mowa w ust. 7.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "10",
+     "path": "par_7/ust_10",
+     "text": "Dopuszcza się lokalizowanie parkingów, których nawierzchnia jest wykonana w technologii rozbieralnej lub przepuszczalnej, w strefie kontrolowanej gazociągów o maksymalnym ciśnieniu roboczym (MOP) do 0,5 MPa włącznie, pod warunkiem uzgodnienia z właściwym operatorem sieci gazowej szczegółowych rozwiązań technicznych lokalizacji tych parkingów.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "11",
+     "path": "par_7/ust_11",
+     "text": "Dopuszcza się lokalizowanie elementów infrastruktury kolejowej określonych w pkt 1, 3–6 i 8–11 w załączniku nr 1 do ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2026 r. poz. 1324 i 1604) w strefie kontrolowanej, pod warunkiem uzgodnienia z właściwym operatorem sieci gazowej szczegółowych rozwiązań technicznych lokalizacji tych elementów infrastruktury kolejowej.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "8",
+   "path": "par_8",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_8/ust_1",
+     "text": "Odległość pionowa mierzona od górnej zewnętrznej ścianki gazociągu lub górnej zewnętrznej ścianki rury osłonowej nie może wynosić mniej niż:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_8/ust_1/pkt_1",
+       "text": "1,0 m do powierzchni jezdni, jednak niemniej niż 0,5 m od spodu konstrukcji nawierzchni;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_8/ust_1/pkt_2",
+       "text": "1,5 m do płaszczyzny przechodzącej przez główki szyn toru kolejowego;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "3",
+       "path": "par_8/ust_1/pkt_3",
+       "text": "0,5 m do dna rowu przydrożnego, a w przypadku linii kolejowej – do dna rowu odwadniającego tory kolejowe lub tramwajowe.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_8/ust_2",
+     "text": "Projekty skrzyżowania gazociągu z drogą, śródlądową drogą wodną i torami linii kolejowej oraz projekty ułożenia gazociągu wzdłuż drogi, śródlądowej drogi wodnej i linii kolejowej należy uzgodnić z właściwym zarządcą tej infrastruktury.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_8/ust_3",
+     "text": "Kąt skrzyżowania gazociągu z torami kolejowymi oraz dwujezdniowymi drogami krajowymi lub wojewódzkimi powinien być zbliżony do 90°, jednak nie może być on mniejszy niż 60°.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "9",
+   "path": "par_9",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_9/ust_1",
+     "text": "Odległość pionowa mierzona od górnej zewnętrznej ścianki gazociągu nie może być mniejsza niż:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_9/ust_1/pkt_1",
+       "text": "1,0 m – do dolnej granicy warstwy ruchomej dna rzeki, kanału wodnego, jeziora lub innego cieku wodnego;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_9/ust_1/pkt_2",
+       "text": "0,5 m – do dna skalistego.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_9/ust_2",
+     "text": "Dla gazociągu ułożonego nad powierzchnią wody odległość pionowa od dolnej zewnętrznej ścianki gazociągu do powierzchni maksymalnego poziomu wody lub maksymalnego wypełnienia się polderu nie może być mniejsza niż 1,0 m.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_9/ust_3",
+     "text": "Dla gazociągu ułożonego nad powierzchnią wody na szlaku żeglownym odległość pionowa od dolnej zewnętrznej ścianki gazociągu do skrajni żeglugowej, z uwzględnieniem parametru najwyższej wody żeglownej (WWŻ), nie może być mniejsza niż 1,5 m.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "4",
+     "path": "par_9/ust_4",
+     "text": "Miejsca skrzyżowania gazociągu ze śródlądową drogą wodną należy oznakować po obu stronach tej drogi zakazem kotwiczenia oraz zakazem postoju dla jednostek pływających na szerokości odpowiadającej co najmniej szerokości strefy kontrolowanej.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "10",
+   "path": "par_10",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_10/ust_1",
+     "text": "Odległość pozioma rzutu fundamentu słupa linii elektroenergetycznej o napięciu do 15,0 kV włącznie od zewnętrznej ścianki gazociągu stalowego nie może być mniejsza niż:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_10/ust_1/pkt_1",
+       "text": "0,5 m – dla gazociągu o maksymalnym ciśnieniu roboczym (MOP) do 0,5 MPa włącznie;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_10/ust_1/pkt_2",
+       "text": "3,0 m – dla gazociągu o maksymalnym ciśnieniu roboczym (MOP) powyżej 0,5 MPa.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_10/ust_2",
+     "text": "Odległość pozioma rzutu fundamentu słupa linii elektroenergetycznej o napięciu powyżej 15,0 kV od zewnętrznej ścianki gazociągu stalowego nie może być mniejsza niż:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_10/ust_2/pkt_1",
+       "text": "5,0 m – dla gazociągu o maksymalnym ciśnieniu roboczym (MOP) do 0,5 MPa włącznie;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_10/ust_2/pkt_2",
+       "text": "10,0 m – dla gazociągu o maksymalnym ciśnieniu roboczym (MOP) powyżej 0,5 MPa.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_10/ust_3",
+     "text": "Odległość uziemienia słupa linii elektroenergetycznej od zewnętrznej ścianki gazociągu stalowego, niezależnie od występującego w nim maksymalnego ciśnienia roboczego (MOP), nie może być mniejsza niż połowa szerokości strefy kontrolowanej, jednak nie może wynosić mniej niż 2,0 m.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "4",
+     "path": "par_10/ust_4",
+     "text": "Odległość pozioma rzutu fundamentu słupa linii elektroenergetycznej od gazociągu z tworzyw sztucznych nie może być mniejsza niż:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_10/ust_4/pkt_1",
+       "text": "0,5 m – dla gazociągu o maksymalnym ciśnieniu roboczym (MOP) do 0,5 MPa włącznie;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_10/ust_4/pkt_2",
+       "text": "2,0 m – dla gazociągu o maksymalnym ciśnieniu roboczym (MOP) powyżej 0,5 MPa do 1,6 MPa włącznie;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "3",
+       "path": "par_10/ust_4/pkt_3",
+       "text": "połowa szerokości strefy kontrolowanej, jednak nie może wynosić mniej niż 3,0 m – dla gazociągu o maksymalnym ciśnieniu roboczym (MOP) powyżej 1,6 MPa.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "5",
+     "path": "par_10/ust_5",
+     "text": "Kąt skrzyżowania gazociągu z linią elektroenergetyczną napowietrzną dla gazociągu ułożonego w gruncie nie może być mniejszy niż 30º.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "6",
+     "path": "par_10/ust_6",
+     "text": "Odległość pionowa zewnętrznej ścianki gazociągu układanego nad gruntem od przewodów linii elektroenergetycznej w skrajnych warunkach zwisu dla linii elektroenergetycznej nie może być mniejsza niż:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_10/ust_6/pkt_1",
+       "text": "3,0 m – dla linii elektroenergetycznej o napięciu do 15,0 kV włącznie;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_10/ust_6/pkt_2",
+       "text": "5,0 m – dla linii elektroenergetycznej o napięciu powyżej 15,0 kV.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "7",
+     "path": "par_10/ust_7",
+     "text": "Odległość gazociągu stalowego od obrysu zewnętrznego uziemienia elektroenergetycznej stacji transformatorów nie może być mniejsza niż:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_10/ust_7/pkt_1",
+       "text": "5,0 m – od granicy strefy kontrolowanej wyznaczonej dla tego gazociągu dla elektroenergetycznych stacji transformatorów o napięciu do 15,0 kV włącznie;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_10/ust_7/pkt_2",
+       "text": "8,0 m – od granicy strefy kontrolowanej wyznaczonej dla tego gazociągu dla elektroenergetycznych stacji transformatorów o napięciu powyżej 15,0 kV.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "8",
+     "path": "par_10/ust_8",
+     "text": "Odległość gazociągu od rzutu skrajnego przewodu linii elektroenergetycznej napowietrznej nie może być mniejsza niż:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_10/ust_8/pkt_1",
+       "text": "połowa szerokości strefy kontrolowanej – dla linii elektroenergetycznej o napięciu do 1,0 kV włącznie;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_10/ust_8/pkt_2",
+       "text": "3,0 m od granicy strefy kontrolowanej – dla linii elektroenergetycznej o napięciu do 15,0 kV włącznie;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "3",
+       "path": "par_10/ust_8/pkt_3",
+       "text": "5,0 m od granicy strefy kontrolowanej – dla linii elektroenergetycznej o napięciu powyżej 15,0 kV.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "9",
+     "path": "par_10/ust_9",
+     "text": "Przepisy ust. 1–3 i 7 stosuje się odpowiednio do gazociągów kompozytowych.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "11",
+   "path": "par_11",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_11/ust_1",
+     "text": "Odległość pozioma zewnętrznej ścianki gazociągu od rzutu fundamentu słupa linii telekomunikacyjnej oraz od rzutu fundamentu innych słupów, podpór i masztów nie może być mniejsza niż:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_11/ust_1/pkt_1",
+       "text": "0,5 m – dla gazociągu o maksymalnym ciśnieniu roboczym (MOP) do 0,5 MPa włącznie;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_11/ust_1/pkt_2",
+       "text": "2,0 m – dla gazociągu o maksymalnym ciśnieniu roboczym (MOP) powyżej 0,5 MPa.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_11/ust_2",
+     "text": "Odległość pozioma gazociągu od rzutu skrajnego przewodu linii telekomunikacyjnej napowietrznej nie może być mniejsza niż połowa szerokości strefy kontrolowanej gazociągu.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_11/ust_3",
+     "text": "Odległość gazociągu od kanalizacji kablowej i kabla ziemnego nie może być mniejsza niż połowa szerokości strefy kontrolowanej gazociągu.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "12",
+   "path": "par_12",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_12/ust_1",
+     "text": "Kąt skrzyżowania gazociągu z liniową infrastrukturą podziemną nie może być mniejszy niż 30º.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_12/ust_2",
+     "text": "Odległość pozioma zewnętrznej ścianki gazociągu od zbiornika lub rurociągu technologicznego w stacji paliw płynnych nie może być mniejsza niż:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_12/ust_2/pkt_1",
+       "text": "20,0 m – dla gazociągu o maksymalnym ciśnieniu roboczym (MOP) powyżej 1,6 MPa;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_12/ust_2/pkt_2",
+       "text": "2,0 m – dla gazociągu o ciśnieniu do 1,6 MPa włącznie.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_12/ust_3",
+     "text": "Odległość gazociągu o maksymalnym ciśnieniu roboczym (MOP) powyżej 0,5 MPa od elektrowni wiatrowej, mierzona między zewnętrzną ścianką gazociągu a zewnętrznym obrysem fundamentu tej elektrowni, nie może być mniejsza niż połowa szerokości strefy kontrolowanej gazociągu, jednak nie może wynosić mniej niż 10,0 m.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "13",
+   "path": "par_13",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_13/ust_1",
+     "text": "Dla gazociągu układanego w terenach leśnych wydziela się pas gruntu bez drzew i krzewów o szerokości minimum po 2,0 m z obu stron osi gazociągu, licząc od zewnętrznej ścianki gazociągu do pni drzew lub do krzewów.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_13/ust_2",
+     "text": "Przepisu ust. 1 nie stosuje się do gazociągu budowanego z wykorzystaniem technologii bezwykopowych, w przypadku ułożenia gazociągu poniżej poziomu systemu korzeniowego drzew.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "14",
+   "path": "par_14",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_14/ust_1",
+     "text": "Gazociągi o maksymalnym ciśnieniu roboczym (MOP) do 0,5 MPa włącznie należy projektować i budować w taki sposób, aby inne obiekty budowlane znajdowały się w odległości od osi gazociągu niemniejszej niż połowa szerokości strefy kontrolowanej.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_14/ust_2",
+     "text": "Gazociągi o maksymalnym ciśnieniu roboczym (MOP) powyżej 0,5 MPa do 10,0 MPa włącznie należy projektować i budować w taki sposób, aby inne obiekty budowlane znajdowały się w odległości od osi gazociągu niemniejszej niż:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_14/ust_2/pkt_1",
+       "text": "połowa szerokości stref kontrolowanych – na terenie zaliczonym do pierwszej klasy lokalizacji,",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_14/ust_2/pkt_2",
+       "text": "dwukrotność połowy szerokości stref kontrolowanych – na terenie zaliczonym do drugiej klasy lokalizacji,",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "3",
+       "path": "par_14/ust_2/pkt_3",
+       "text": "trzykrotność połowy szerokości stref kontrolowanych – na terenie zaliczonym do trzeciej klasy lokalizacji",
+       "children": []
+      },
+      {
+       "type": "text",
+       "text": "– na którym są usytuowane obiekty budowlane."
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_14/ust_3",
+     "text": "Odległość mierzona między osią gazociągu o maksymalnym ciśnieniu roboczym (MOP) powyżej 10,0 MPa a budynkiem nie może być mniejsza niż trzykrotność połowy szerokości strefy kontrolowanej gazociągu, niezależnie od klasy lokalizacji.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "4",
+     "path": "par_14/ust_4",
+     "text": "Obiekty budowlane należy lokalizować w odległościach od istniejącego gazociągu niemniejszych niż określone w ust. 1 i 2, uwzględniając klasy lokalizacji gazociągów przyjęte na etapie jego projektowania zgodnie z § 5 ust. 2–4.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "15",
+   "path": "par_15",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_15/ust_1",
+     "text": "Przy zbliżeniach gazociągów do elementów uzbrojenia terenu odległość między powierzchnią zewnętrzną ścianki gazociągu a skrajnymi elementami sieci uzbrojenia terenu nie może być mniejsza niż 0,4 m, a przy skrzyżowaniach – mniejsza niż 0,2 m.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_15/ust_2",
+     "text": "Dla gazociągu o maksymalnym ciśnieniu roboczym (MOP) do 1,6 MPa włącznie układanego równolegle do istniejącego gazociągu o maksymalnym ciśnieniu roboczym (MOP) do 1,6 MPa włącznie odległość między powierzchniami zewnętrznymi ścianek gazociągów nie może być mniejsza niż:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_15/ust_2/pkt_1",
+       "text": "0,2 m – dla gazociągu o średnicy do DN 150 włącznie;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_15/ust_2/pkt_2",
+       "text": "0,4 m – dla gazociągu o średnicy powyżej DN 150.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_15/ust_3",
+     "text": "Dla gazociągu układanego równolegle do istniejącego gazociągu, jeżeli maksymalne ciśnienie robocze (MOP) jednego z gazociągów jest większe niż 1,6 MPa, odległość między powierzchniami zewnętrznymi ścianek gazociągów nie może być mniejsza niż:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_15/ust_3/pkt_1",
+       "text": "0,2 m – dla gazociągu o średnicy do DN 80 włącznie;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_15/ust_3/pkt_2",
+       "text": "0,5 m – dla gazociągu o średnicy powyżej DN 80 do DN 150 włącznie;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "3",
+       "path": "par_15/ust_3/pkt_3",
+       "text": "1,0 m – dla gazociągu o średnicy powyżej DN 150 do DN 300 włącznie;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "4",
+       "path": "par_15/ust_3/pkt_4",
+       "text": "1,5 m – dla gazociągu o średnicy powyżej DN 300 do DN 500 włącznie;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "5",
+       "path": "par_15/ust_3/pkt_5",
+       "text": "2,0 m – dla gazociągu o średnicy powyżej DN 500 do DN 900 włącznie;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "6",
+       "path": "par_15/ust_3/pkt_6",
+       "text": "2,5 m – dla gazociągu o średnicy powyżej DN 900.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "4",
+     "path": "par_15/ust_4",
+     "text": "Jeżeli gazociągi o różnych średnicach są układane równolegle, odległość między nimi ustala się zgodnie z ust. 2 lub 3, biorąc pod uwagę większą ze średnic.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "5",
+     "path": "par_15/ust_5",
+     "text": "Dopuszcza się, po uzgodnieniu z operatorem sieci gazowej, układanie w strefie kontrolowanej gazociągu linii telekomunikacyjnej służącej do obsługi tego gazociągu oraz innych rurociągów i instalacji będących własnością przedsiębiorstwa energetycznego.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "16",
+   "path": "par_16",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_16/ust_1",
+     "text": "Gazociąg o maksymalnym ciśnieniu roboczym (MOP) powyżej 0,5 MPa należy podzielić na odcinki za pomocą zespołów zaporowo-upustowych.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_16/ust_2",
+     "text": "Przy określaniu odległości między zespołami zaporowo-upustowymi należy uwzględnić średnicę gazociągu, maksymalne ciśnienie robocze (MOP) oraz czas opróżnienia gazociągu z gazu.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_16/ust_3",
+     "text": "Odległość między zespołami zaporowo-upustowymi nie może być większa niż:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_16/ust_3/pkt_1",
+       "text": "18,0 km – dla gazociągów usytuowanych w pierwszej klasie lokalizacji;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_16/ust_3/pkt_2",
+       "text": "36,0 km – dla gazociągów usytuowanych w drugiej i trzeciej klasie lokalizacji.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "label": "Rozdział 3",
+   "text": "Stacje gazowe"
+  },
+  {
+   "type": "par",
+   "num": "17",
+   "path": "par_17",
+   "text": "Stacje gazowe dzieli się według maksymalnego ciśnienia roboczego (MOP) na wejściu do stacji na stacje:",
+   "children": [
+    {
+     "type": "pkt",
+     "num": "1",
+     "path": "par_17/pkt_1",
+     "text": "niskiego ciśnienia – dla ciśnienia do 10 kPa włącznie;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "2",
+     "path": "par_17/pkt_2",
+     "text": "średniego ciśnienia – dla ciśnienia powyżej 10 kPa do 0,5 MPa włącznie;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "3",
+     "path": "par_17/pkt_3",
+     "text": "podwyższonego średniego ciśnienia – dla ciśnienia powyżej 0,5 MPa do 1,6 MPa włącznie;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "4",
+     "path": "par_17/pkt_4",
+     "text": "wysokiego ciśnienia – dla ciśnienia powyżej 1,6 MPa.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "18",
+   "path": "par_18",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_18/ust_1",
+     "text": "Poszczególne elementy stacji gazowej należy instalować w obudowie, pod zadaszeniem lub na otwartej przestrzeni.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_18/ust_2",
+     "text": "Stację gazową należy lokalizować na powierzchni terenu, pod powierzchnią terenu lub na dachach budynków, w odpowiednich obudowach zabezpieczonych przed dostępem osób nieuprawnionych.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_18/ust_3",
+     "text": "Pod powierzchnią terenu i na dachach budynków dopuszcza się lokalizowanie stacji gazowych, których maksymalne ciśnienie robocze (MOP) nie przekracza 0,5 MPa.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "19",
+   "path": "par_19",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_19/ust_1",
+     "text": "Stację gazową z funkcją redukcji należy wyposażyć w co najmniej dwa ciągi redukcyjne działające samoczynnie, w tym jeden ciąg rezerwowy, o przepustowości równej przepustowości stacji.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_19/ust_2",
+     "text": "W przypadku zastosowania w stacjach gazowych więcej niż dwóch ciągów redukcyjnych dopuszcza się, aby każdy z nich miał przepustowość mniejszą niż przepustowość stacji gazowej, pod warunkiem zapewnienia przez zabudowany ciąg lub ciągi rezerwowe przepustowości co najmniej ciągu roboczego o maksymalnej przepustowości.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "20",
+   "path": "par_20",
+   "text": "W sieci gazowej o maksymalnym ciśnieniu roboczym (MOP) od 10,0 kPa do 0,5 MPa włącznie dopuszcza się instalowanie stacji gazowej z jednym ciągiem redukcyjnym, pod warunkiem że:",
+   "children": [
+    {
+     "type": "pkt",
+     "num": "1",
+     "path": "par_20/pkt_1",
+     "text": "stacja ta współpracuje z innymi stacjami gazowymi mogącymi przejąć jej funkcje lub",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "2",
+     "path": "par_20/pkt_2",
+     "text": "wyłączenie się stacji gazowej na skutek awarii nie spowoduje zakłóceń w dostawie gazu dla odbiorców.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "21",
+   "path": "par_21",
+   "text": "Ciąg redukcyjny należy wyposażyć w urządzenie regulujące ciśnienie i zawór szybkozamykający, zabezpieczające przed nadmiernym wzrostem ciśnienia wyjściowego.",
+   "children": []
+  },
+  {
+   "type": "par",
+   "num": "22",
+   "path": "par_22",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_22/ust_1",
+     "text": "W stacjach gazowych z wielostopniową redukcją ciśnienia gazu każdy stopień redukcji ciśnienia gazu należy wyposażyć w odrębny system ciśnieniowego bezpieczeństwa.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_22/ust_2",
+     "text": "Dopuszcza się wyposażenie kilku szeregowo pracujących stopni redukcji ciśnienia gazu w jeden system ciśnieniowego bezpieczeństwa, pod warunkiem że maksymalne ciśnienie robocze (MOP) urządzeń i rurociągów poszczególnych stopni redukcji ciśnienia gazu nie będzie mniejsze niż maksymalne ciśnienie robocze (MOP), jakie może wystąpić w układzie.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "23",
+   "path": "par_23",
+   "text": "System redukcji ciśnienia nie może umożliwiać przekroczenia ciśnienia roboczego (OP) wyjściowego, które jest obliczane jako iloczyn maksymalnego ciśnienia roboczego (MOP) na wyjściu ze stacji gazowej i współczynnika:",
+   "children": [
+    {
+     "type": "pkt",
+     "num": "1",
+     "path": "par_23/pkt_1",
+     "text": "1,025 – jeżeli ciśnienie robocze (OP) jest większe niż 1,6 MPa;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "2",
+     "path": "par_23/pkt_2",
+     "text": "1,050 – jeżeli ciśnienie robocze (OP) jest równe lub mniejsze niż 1,6 MPa i większe niż 0,5 MPa;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "3",
+     "path": "par_23/pkt_3",
+     "text": "1,075 – jeżeli ciśnienie robocze (OP) jest równe lub mniejsze niż 0,5 MPa i większe niż 0,2 MPa;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "4",
+     "path": "par_23/pkt_4",
+     "text": "1,125 – jeżeli ciśnienie robocze (OP) jest równe lub mniejsze niż 0,2 MPa.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "24",
+   "path": "par_24",
+   "text": "System ciśnieniowego bezpieczeństwa nie może umożliwiać przekroczenia maksymalnego ciśnienia przypadkowego (MIP), które jest obliczane jako iloczyn maksymalnego ciśnienia roboczego (MOP) na wyjściu ze stacji gazowej i współczynnika:",
+   "children": [
+    {
+     "type": "pkt",
+     "num": "1",
+     "path": "par_24/pkt_1",
+     "text": "1,15 – jeżeli maksymalne ciśnienie robocze (MOP) jest większe niż 4,0 MPa;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "2",
+     "path": "par_24/pkt_2",
+     "text": "1,20 – jeżeli maksymalne ciśnienie robocze (MOP) jest równe lub mniejsze niż 4,0 MPa i większe niż 1,6 MPa;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "3",
+     "path": "par_24/pkt_3",
+     "text": "1,30 – jeżeli maksymalne ciśnienie robocze (MOP) jest równe lub mniejsze niż 1,6 MPa i większe niż 0,5 MPa;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "4",
+     "path": "par_24/pkt_4",
+     "text": "1,40 – jeżeli maksymalne ciśnienie robocze (MOP) jest równe lub mniejsze niż 0,5 MPa i większe niż 0,2 MPa;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "5",
+     "path": "par_24/pkt_5",
+     "text": "1,75 – jeżeli maksymalne ciśnienie robocze (MOP) jest równe lub mniejsze niż 0,2 MPa i większe niż 0,01 MPa;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "6",
+     "path": "par_24/pkt_6",
+     "text": "2,50 – jeżeli maksymalne ciśnienie robocze (MOP) jest równe lub mniejsze niż 0,01 MPa.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "25",
+   "path": "par_25",
+   "text": "W stacji gazowej:",
+   "children": [
+    {
+     "type": "pkt",
+     "num": "1",
+     "path": "par_25/pkt_1",
+     "text": "w przypadku braku przepływu gazu należy zastosować wydmuchowy zawór upustowy, jeżeli z powodu wzrostu temperatury będzie w niej wzrastało ciśnienie mogące spowodować zadziałanie zaworu szybkozamykającego; przepustowość wydmuchowego zaworu upustowego nie może być większa niż 2 % przepustowości ciągu redukcyjnego;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "2",
+     "path": "par_25/pkt_2",
+     "text": "dopuszcza się stosowanie wydmuchowych zaworów upustowych o przepustowości równej przepustowości ciągu redukcyjnego, pod warunkiem że przepustowość ta nie jest większa niż 60 m³/h;",
+     "children": []
+    },
+    {
+     "type": "pkt",
+     "num": "3",
+     "path": "par_25/pkt_3",
+     "text": "dopuszcza się instalowanie armatury zaporowej przed wydmuchowym zaworem upustowym, pod warunkiem że armatura ta jest zabezpieczona przed przypadkowym zamknięciem.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "26",
+   "path": "par_26",
+   "text": "Ciąg redukcyjny należy wyposażyć w armaturę zaporową służącą do jego wyłączenia.",
+   "children": []
+  },
+  {
+   "type": "par",
+   "num": "27",
+   "path": "par_27",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_27/ust_1",
+     "text": "Jeżeli w sieci gazowej jest możliwe wystąpienie zmian kierunku przepływu gazu, stację pomiarową należy wyposażyć w zawór zwrotny lub przystosować do dwukierunkowego pomiaru przepływu gazu.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_27/ust_2",
+     "text": "Wyposażenie stacji pomiarowej w urządzenia pomiarowe, w tym liczbę ciągów pomiarowych połączonych równolegle lub szeregowo, należy dostosować do wielkości strumienia objętości gazu przepływającego przez sieć gazową.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_27/ust_3",
+     "text": "Jeżeli armatura zaporowa po stronie wejściowej do stacji pomiarowej uniemożliwia bezpieczne wyrównanie ciśnienia przed i za armaturą, stację pomiarową należy wyposażyć w obejścia służące do wyrównania ciśnienia przed i za tą armaturą oraz niedopuszczające do powstania różnicy ciśnienia na gazomierzu mogącej spowodować jego uszkodzenie.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "28",
+   "path": "par_28",
+   "text": "Na wejściu do stacji gazowej za armaturą zaporową lub w ciągach redukcyjnych należy zainstalować układ filtrów przeciwpyłowych, wyposażonych w manometr różnicowy do pomiaru spadku ciśnienia gazu na filtrze.",
+   "children": []
+  },
+  {
+   "type": "par",
+   "num": "29",
+   "path": "par_29",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_29/ust_1",
+     "text": "Przewody wejściowe i wyjściowe stacji gazowych należy wyposażyć w zespoły zaporowo-upustowe: wejściowy i wyjściowy. Armaturę zespołów zaporowo-upustowych należy umieścić w sposób umożliwiający jej uruchomienie w przypadku awarii stacji gazowej.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_29/ust_2",
+     "text": "Zespoły zaporowo-upustowe wejściowe i wyjściowe stacji gazowej należy oznakować i wyposażyć w elementy umożliwiające blokadę napędów armatury w pozycjach otwartej lub zamkniętej.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "30",
+   "path": "par_30",
+   "text": "Metalowe elementy stacji gazowych należy zabezpieczyć przed korozją.",
+   "children": []
+  },
+  {
+   "type": "par",
+   "num": "31",
+   "path": "par_31",
+   "text": "W stacjach gazowych dopuszcza się instalowanie przewodu obejściowego, pod warunkiem że zostanie on wyposażony w co najmniej ręczny zawór regulacyjny oraz system ciśnieniowego bezpieczeństwa z jednym zaworem szybkozamykającym oraz wydmuchowym zaworem upustowym.",
+   "children": []
+  },
+  {
+   "type": "par",
+   "num": "32",
+   "path": "par_32",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_32/ust_1",
+     "text": "Ciąg redukcyjny należy wyposażyć w urządzenia systemu ciśnieniowego bezpieczeństwa i systemu redukcji ciśnienia oraz aparaturę kontrolno-pomiarową.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_32/ust_2",
+     "text": "W stacji gazowej należy zainstalować urządzenie rejestrujące ciśnienie wejściowe i wyjściowe gazu.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_32/ust_3",
+     "text": "Dopuszcza się stosowanie systemu sterowania ciśnieniem w stacjach gazowych z funkcją redukcji lub regulacji.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "33",
+   "path": "par_33",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_33/ust_1",
+     "text": "W instalacji do nawaniania gazu należy zapewnić odpowiedni stopień nawonienia gazu.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_33/ust_2",
+     "text": "W stacji gazowej środki nawaniające do gazu należy wprowadzać na przewodach wyjściowych z tej stacji. Jeżeli konstrukcja stacji gazowej uniemożliwia wprowadzenie środków nawaniających na przewodach wyjściowych z tej stacji, dopuszcza się wprowadzenie środków nawaniających w innym miejscu stacji gazowej.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_33/ust_3",
+     "text": "Instalacje do nawaniania gazu należy instalować w wydzielonych pomieszczeniach.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "4",
+     "path": "par_33/ust_4",
+     "text": "Zbiorniki ze środkiem nawaniającym gaz należy sytuować nad powierzchnią terenu.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "5",
+     "path": "par_33/ust_5",
+     "text": "Pod zbiornikami ze środkiem nawaniającym gaz należy umieścić ruchomą wannę o pojemności zapewniającej przejęcie całej zawartości tych zbiorników.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "6",
+     "path": "par_33/ust_6",
+     "text": "Zbiorniki ze środkiem nawaniającym gaz należy wyposażyć we wskaźniki poziomu ich napełnienia, zawory spustowe oraz dodatkowe przewody do upustu gazu przez filtr wypełniony sorbentem, wyprowadzane na zewnątrz pomieszczenia z tymi zbiornikami.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "34",
+   "path": "par_34",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_34/ust_1",
+     "text": "W pomieszczeniach z wentylacją naturalną lub mechaniczną, w których znajdują się urządzenia stacji gazowych, należy zapewniać wymianę powietrza w ilości uniemożliwiającej przekroczenie stężenia gazu powyżej 10 % jego dolnej granicy wybuchowości.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_34/ust_2",
+     "text": "Dopuszcza się przekroczenie stężenia gazu powyżej 10 % dolnej granicy wybuchowości, lecz niewięcej niż do 40 % dolnej granicy wybuchowości, pod warunkiem określenia zasięgu stref zagrożenia wybuchem dla wszystkich otworów prowadzących na zewnątrz obudów stacji gazowej, w tym otworów wentylacyjnych, otwieranych okien oraz drzwi z pomieszczeń zagrożonych wybuchem.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_34/ust_3",
+     "text": "W stacjach gazowych lokalizowanych na terenie tłoczni gazu należy stosować dodatkową awaryjną wentylację wywiewną, uruchamianą od wewnątrz i z zewnątrz pomieszczenia.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "35",
+   "path": "par_35",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_35/ust_1",
+     "text": "W stacji gazowej wyloty rur upustowych odprowadzających gaz do atmosfery należy umieścić w sposób uniemożliwiający stwarzanie przez gaz przepływający tymi rurami zagrożenia dla pracowników obsługujących stację gazową i przedostawanie się go do palenisk kotłów gazowych lub pomieszczeń.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_35/ust_2",
+     "text": "Należy stosować rury upustowe odprowadzające gaz do atmosfery, które:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_35/ust_2/pkt_1",
+       "text": "umożliwiają wypływ gazu do góry;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_35/ust_2/pkt_2",
+       "text": "posiadają zabezpieczenie przed negatywnym oddziaływaniem opadów atmosferycznych;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "3",
+       "path": "par_35/ust_2/pkt_3",
+       "text": "znajdują się na wysokości co najmniej 3,0 m nad poziomem, z którego są obsługiwane, i co najmniej 1,0 m ponad dachem obudowy stacji gazowej.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "36",
+   "path": "par_36",
+   "text": "Dla wydmuchowego zaworu upustowego w stacji gazowej należy stosować oddzielne rury upustowe.",
+   "children": []
+  },
+  {
+   "type": "par",
+   "num": "37",
+   "path": "par_37",
+   "text": "Urządzenia i aparaturę kontrolno-pomiarową należy rozmieścić w sposób zapewniający dostęp dla osób obsługujących stację gazową.",
+   "children": []
+  },
+  {
+   "type": "par",
+   "num": "38",
+   "path": "par_38",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_38/ust_1",
+     "text": "Drzwi wejściowe i okna otwierane w pomieszczeniach, w których są zlokalizowane urządzenia technologiczne i urządzenia do nawaniania gazu, nie mogą być umieszczone po tej samej stronie obudowy stacji gazowej, co drzwi i okna innych pomieszczeń. Drzwi wejściowe należy tak zamontować, aby otwierały się na zewnątrz, a także wyposażyć od wewnątrz w zamki antypaniczne oraz blokadę zabezpieczającą przed ich zamknięciem. Zamki antypaniczne nie są wymagane, jeżeli obsługa stacji gazowej jest możliwa wyłącznie z zewnątrz pomieszczenia.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_38/ust_2",
+     "text": "Po tej samej stronie obudowy stacji gazowej, gdzie znajdują się drzwi i okna pomieszczeń zagrożonych wybuchem, dopuszcza się umieszczanie w pomieszczeniach zlokalizowanych poza strefą zagrożenia wybuchem okien nieotwieranych i drzwi zaopatrzonych w urządzenia zapewniające ich samoczynne zamykanie.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "39",
+   "path": "par_39",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_39/ust_1",
+     "text": "Naziemne stacje gazowe o maksymalnym ciśnieniu roboczym (MOP) większym niż 1,6 MPa należy ogrodzić w sposób uniemożliwiający dostęp osób nieuprawnionych.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_39/ust_2",
+     "text": "Na terenie ogrodzonej stacji gazowej nie mogą znajdować się drzewa i krzewy.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "label": "Rozdział 4",
+   "text": "Zespół gazowy na przyłączu"
+  },
+  {
+   "type": "par",
+   "num": "40",
+   "path": "par_40",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_40/ust_1",
+     "text": "Zespół gazowy na przyłączu składa się z:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_40/ust_1/pkt_1",
+       "text": "ciągów redukcyjnych, pomiarowych lub redukcyjno-pomiarowych;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_40/ust_1/pkt_2",
+       "text": "armatury zaporowej na wejściu i wyjściu;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "3",
+       "path": "par_40/ust_1/pkt_3",
+       "text": "filtrów;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "4",
+       "path": "par_40/ust_1/pkt_4",
+       "text": "aparatury kontrolno-pomiarowej;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "5",
+       "path": "par_40/ust_1/pkt_5",
+       "text": "złączy izolujących, jeżeli instalacja redukcji współpracuje z rurociągiem stalowym;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "6",
+       "path": "par_40/ust_1/pkt_6",
+       "text": "obudowy.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_40/ust_2",
+     "text": "Zespół gazowy na przyłączu należy wyposażyć w co najmniej jeden ciąg redukcyjny. Niedopuszczalne jest stosowanie rezerwowego ciągu redukcyjnego z regulacją ręczną.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_40/ust_3",
+     "text": "Dopuszcza się instalowanie urządzeń rejestrujących ciśnienie wyjściowe gazu łącznie z urządzeniami zespołu gazowego na przyłączu.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "4",
+     "path": "par_40/ust_4",
+     "text": "W zespołach gazowych na przyłączu nie można stosować wydmuchowych zaworów upustowych o przepustowości ciągu redukcyjnego.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "41",
+   "path": "par_41",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_41/ust_1",
+     "text": "Minimalne odległości projektowanych zespołów gazowych na przyłączu od istniejących i projektowanych budynków nie mogą być mniejsze niż poziomy zasięg stref zagrożenia wybuchem.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_41/ust_2",
+     "text": "Przepis ust. 1 stosuje się także przy ustalaniu odległości projektowanych budynków od istniejących zespołów gazowych na przyłączu.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_41/ust_3",
+     "text": "Obudowę punktów gazowych należy wentylować w sposób naturalny przez nawiewne i wywiewne otwory wentylacyjne, których łączna powierzchnia nie jest mniejsza niż 2 % powierzchni przekroju poziomego obudowy tych punktów.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "label": "Rozdział 5",
+   "text": "Tłocznie gazu"
+  },
+  {
+   "type": "par",
+   "num": "42",
+   "path": "par_42",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_42/ust_1",
+     "text": "Teren, na którym jest usytuowana tłocznia gazu, należy ogrodzić ogrodzeniem z co najmniej dwiema furtkami oraz dwiema bramami wjazdowymi i wyjazdowymi oraz zabezpieczyć przed dostępem osób nieuprawnionych.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_42/ust_2",
+     "text": "Na terenie, o którym mowa w ust. 1, drogi i place należy sytuować w sposób zapewniający dostęp do poszczególnych obiektów budowlanych i urządzeń technicznych na tym terenie oraz w sposób spełniający wymagania dla dróg pożarowych określone w przepisach dotyczących przeciwpożarowego zaopatrzenia w wodę oraz dróg pożarowych.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_42/ust_3",
+     "text": "W miejscach skrzyżowań gazociągów zbudowanych nad gruntem z ciągami komunikacji pieszej na terenie tłoczni gazu należy wykonać przejścia bezkolizyjne.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "4",
+     "path": "par_42/ust_4",
+     "text": "Na wejściu i wyjściu tłoczni gazu oraz poszczególnych agregatów sprężarkowych gazu należy instalować zespoły zaporowo-upustowe lub inne urządzenia składające się z dwóch kurków odcinających i upustu między nimi, wyposażone w system sterowania ciśnieniem.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "5",
+     "path": "par_42/ust_5",
+     "text": "Armaturę zespołów zaporowo-upustowych tłoczni gazu, o której mowa w ust. 4, należy wyposażyć w napędy sterowane zdalnie, miejscowo i ręcznie.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "6",
+     "path": "par_42/ust_6",
+     "text": "Należy stosować system zdalnego sterowania zespołami zaporowo-upustowymi, który jest uruchamiany z dyspozytorni, a także współpracuje z układami sterowania agregatami sprężarkowymi oraz układem sterowania tłocznią gazu.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "7",
+     "path": "par_42/ust_7",
+     "text": "Na wyjściu z orurowania agregatu sprężarkowego należy zamontować zawór zwrotny, który sytuuje się za obiegiem umożliwiającym odciążenie sprężarki podczas jej rozruchu i zatrzymywania.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "8",
+     "path": "par_42/ust_8",
+     "text": "Napędy armatury zespołów zaporowo-upustowych na wejściu i wyjściu tłoczni należy oznakować i wyposażyć w elementy umożliwiające blokadę w pozycjach otwartej lub zamkniętej.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "43",
+   "path": "par_43",
+   "text": "Agregaty sprężarkowe tłoczni gazu należy wyposażyć w systemy automatycznej regulacji wydajności.",
+   "children": []
+  },
+  {
+   "type": "par",
+   "num": "44",
+   "path": "par_44",
+   "text": "Na wejściu tłoczni gazu należy zamontować filtry lub filtroseparatory o przepustowości co najmniej równej przepustowości tłoczni gazu z filtrem lub filtroseparatorem rezerwowym.",
+   "children": []
+  },
+  {
+   "type": "par",
+   "num": "45",
+   "path": "par_45",
+   "text": "Dopuszcza się łączenie rur wydmuchowych gazu, o jednakowej funkcji, przez wspólny kolektor. W tym przypadku na każdej rurze wydmuchowej gazu, przed jej połączeniem z rurą zbiorczą, należy stosować armaturę zabezpieczającą przed zmianą kierunku przepływającego gazu.",
+   "children": []
+  },
+  {
+   "type": "par",
+   "num": "46",
+   "path": "par_46",
+   "text": "Gazociągi o różnym maksymalnym ciśnieniu roboczym (MOP) należy wyposażyć w miejscu ich połączenia w armaturę zaporową i ciśnieniowy system bezpieczeństwa uniemożliwiający przekroczenie maksymalnego ciśnienia roboczego (MOP) w gazociągu o mniejszym ciśnieniu.",
+   "children": []
+  },
+  {
+   "type": "par",
+   "num": "47",
+   "path": "par_47",
+   "text": "Tłocznię gazu należy wyposażyć w system bezpieczeństwa tłoczni gazu zawierający układ wyłączenia awaryjnego oraz przyrządy do pomiaru parametrów pracy z odczytem lokalnym lub zdalnym.",
+   "children": []
+  },
+  {
+   "type": "par",
+   "num": "48",
+   "path": "par_48",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_48/ust_1",
+     "text": "Pomieszczenia, w których znajdują się agregaty sprężarkowe, należy wyposażyć na każdym poziomie obsługowym w co najmniej dwa wyjścia ewakuacyjne o szerokości co najmniej 0,9 m i wysokości co najmniej 2,0 m umożliwiające ewakuację w dwóch niezależnych kierunkach, prowadzące bezpośrednio lub drogami komunikacji ogólnej do miejsca bezpiecznego.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_48/ust_2",
+     "text": "W pomieszczeniach, w których znajdują się agregaty sprężarkowe, poziomy obsługi należy rozdzielić ażurowymi podestami.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_48/ust_3",
+     "text": "Fundamenty i posadowienie agregatów sprężarkowych należy tak projektować i budować, aby przejmowały obciążenia dynamiczne i statyczne pochodzące od sprężarek gazu i napędu oraz obciążenia pochodzące z orurowania agregatów sprężarkowych.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "49",
+   "path": "par_49",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_49/ust_1",
+     "text": "Tłocznię gazu należy wyposażyć w układ sterowania tłocznią gazu, który:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_49/ust_1/pkt_1",
+       "text": "umożliwia ręczne lub automatyczne sterowanie tłocznią gazu;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_49/ust_1/pkt_2",
+       "text": "zapewnia bezpieczne i niezawodne sterowanie oraz kontrolę pracy tłoczni gazu;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "3",
+       "path": "par_49/ust_1/pkt_3",
+       "text": "posiada:",
+       "children": [
+        {
+         "type": "lit",
+         "num": "a",
+         "path": "par_49/ust_1/pkt_3/lit_a",
+         "text": "system nadzoru i wizualizacji tłoczni gazu oraz instalacji i obiektów pomocniczych,",
+         "children": []
+        },
+        {
+         "type": "lit",
+         "num": "b",
+         "path": "par_49/ust_1/pkt_3/lit_b",
+         "text": "system informatyczny przechowywania i analizy parametrów pracy tłoczni gazu wraz z instalacjami i obiektami pomocniczymi,",
+         "children": []
+        },
+        {
+         "type": "lit",
+         "num": "c",
+         "path": "par_49/ust_1/pkt_3/lit_c",
+         "text": "system sygnalizacji pożarowej obejmujący ochroną wszystkie budynki na terenie tłoczni, połączony z komendą Państwowej Straży Pożarnej lub innym obiektem wskazanym przez właściwego miejscowo komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej.",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_49/ust_2",
+     "text": "Układ sterowania tłocznią gazu należy umiejscowić w dyspozytorni.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_49/ust_3",
+     "text": "Systemy sterowania, nadzoru i wizualizacji należy wyposażyć w awaryjne układy zasilania, zapewniające co najmniej dwugodzinne zasilanie w przypadku awarii zasilania w energię elektryczną.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "4",
+     "path": "par_49/ust_4",
+     "text": "Na terenie tłoczni gazu:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_49/ust_4/pkt_1",
+       "text": "kanalizację kablową i teletechniczną należy odseparować od budynków lub uszczelnić gazoszczelnie przyłącza tej kanalizacji do budynków;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_49/ust_4/pkt_2",
+       "text": "należy zapewnić przewietrzanie studni kablowych.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "50",
+   "path": "par_50",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_50/ust_1",
+     "text": "Tłocznię gazu ze sprężarkami napędzanymi silnikami elektrycznymi należy zasilać w energię elektryczną z dwóch niezależnych samoczynnie załączających się źródeł energii elektrycznej.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_50/ust_2",
+     "text": "Drugie zasilanie w energię elektryczną tłoczni gazu z turbinami gazowymi i sprężarkami napędzanymi silnikami spalinowymi może być zastąpione przez agregat prądotwórczy włączany automatycznie.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "label": "Rozdział 6",
+   "text": "Magazyny gazu oraz zakłady górnicze wydobywające gaz ziemny"
+  },
+  {
+   "type": "par",
+   "num": "51",
+   "path": "par_51",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_51/ust_1",
+     "text": "Do gazociągów połączonych z instalacją podziemnych bezzbiornikowych magazynów gazu oraz zakładami górniczymi wydobywającymi gaz ziemny w zakresie nieuregulowanym w niniejszym rozdziale stosuje się odpowiednio przepisy rozdziału 2.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_51/ust_2",
+     "text": "Sytuując instalacje podziemnego bezzbiornikowego magazynu gazu, należy uwzględnić:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "par_51/ust_2/pkt_1",
+       "text": "warunki geologiczne i hydrogeologiczne;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "par_51/ust_2/pkt_2",
+       "text": "obecne i planowane granice zabudowy;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "3",
+       "path": "par_51/ust_2/pkt_3",
+       "text": "odległość od sieci gazowej;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "4",
+       "path": "par_51/ust_2/pkt_4",
+       "text": "minimalizację emisji szkodliwych substancji stałych, ciekłych i gazowych;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "5",
+       "path": "par_51/ust_2/pkt_5",
+       "text": "usytuowanie linii kolejowych, dróg oraz budynków użyteczności publicznej i zamieszkania zbiorowego względem instalacji magazynu gazu.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "52",
+   "path": "par_52",
+   "text": "Stacje gazowe wchodzące w skład urządzeń powierzchniowych podziemnych bezzbiornikowych magazynów gazu należy projektować i budować w sposób określony w rozdziale 3, a tłocznie gazu, w tym obiekty służące do podnoszenia ciśnienia w ramach instalacji podziemnych bezzbiornikowych magazynów gazu – w sposób określony w rozdziale 5.",
+   "children": []
+  },
+  {
+   "type": "par",
+   "num": "53",
+   "path": "par_53",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_53/ust_1",
+     "text": "Stacje gazowe wchodzące w skład urządzeń powierzchniowych zakładów górniczych wydobywających gaz ziemny należy projektować i budować w sposób określony w § 17, § 18, § 19 ust. 2, § 20–24, § 25 pkt 1 i 2, § 26–33, § 34 ust. 1 i 2 oraz § 35–39.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_53/ust_2",
+     "text": "Tłocznie gazu wchodzące w skład urządzeń powierzchniowych zakładów górniczych wydobywających gaz ziemny, z wyjątkiem tłoczni gazu służącej do podnoszenia ciśnienia bezpośrednio wydobytego z odwiertu gazu w celu jego przesłania do instalacji uzdatniania do parametrów handlowych, należy wykonać w sposób określony w § 42 ust. 3 i 5–8, § 43, § 45–48 oraz § 49 ust. 1 i 4.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "54",
+   "path": "par_54",
+   "text": "W podziemnych bezzbiornikowych magazynach gazu lub gazociągach znajdujących się na terenie zakładów górniczych wydobywających gaz ziemny należy zainstalować urządzenia telemetryczne służące do przekazywania parametrów charakteryzujących pracę bezzbiornikowego magazynu gazu lub tego zakładu górniczego oraz stanów awaryjnych.",
+   "children": []
+  },
+  {
+   "type": "heading",
+   "label": "Rozdział 7",
+   "text": "Przepisy przejściowe i przepis końcowy"
+  },
+  {
+   "type": "par",
+   "num": "55",
+   "path": "par_55",
+   "text": "",
+   "children": [
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "par_55/ust_1",
+     "text": "Szerokość stref kontrolowanych dla gazociągów wybudowanych przed dniem 5 września 2013 r. lub gazociągów, dla których przed tym dniem wydano pozwolenie na budowę, jest określona w załączniku do rozporządzenia.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "par_55/ust_2",
+     "text": "Szerokość stref kontrolowanych dla sytuowania obiektów terenowych nieujętych w tabeli 1 w załączniku do rozporządzenia jest określana przez przedsiębiorstwo energetyczne, które uwzględnia ich parametry funkcjonalne, stopień oddziaływania na sieć gazową oraz wyznaczone szerokości stref kontrolowanych dla obiektów o zbliżonej charakterystyce użytkowej wymienionych w tej tabeli.",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "par_55/ust_3",
+     "text": "Szerokość stref kontrolowanych dla sytuowania obiektów terenowych nieujętych w tabeli 2 w załączniku do rozporządzenia jest określana przez przedsiębiorstwo energetyczne, które uwzględnia ich parametry funkcjonalne, stopień oddziaływania na sieć gazową oraz wyznaczone maksymalne szerokości stref kontrolowanych dla obiektów o zbliżonej charakterystyce użytkowej wymienionych w tej tabeli.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "par",
+   "num": "56",
+   "path": "par_56",
+   "text": "Do gazociągów wybudowanych w okresie od dnia 5 września 2013 r. do dnia wejścia w życie rozporządzenia lub gazociągów, dla których w tym okresie wydano pozwolenie na budowę, stosuje się przepisy rozporządzenia Ministra Gospodarki z dnia 26 kwietnia 2013 r. w sprawie warunków technicznych, jakim powinny odpowiadać sieci gazowe i ich usytuowanie (Dz. U. poz. 640) w brzmieniu obowiązującym w dniu 20 września 2026 r.",
+   "children": []
+  },
+  {
+   "type": "par",
+   "num": "57",
+   "path": "par_57",
+   "text": "Do gazociągów, dla których zostało wydane pozwolenie na przebudowę po dniu wejścia w życie rozporządzenia, stosuje się przepisy rozporządzenia.",
+   "children": []
+  },
+  {
+   "type": "par",
+   "num": "58",
+   "path": "par_58",
+   "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.[^3]",
+   "children": []
+  },
+  {
+   "type": "signature",
+   "text": "Minister Energii: M. Motyka"
+  }
+ ],
+ "annexes": [
+  {
+   "heading": "Załącznik do rozporządzenia Ministra Energii z dnia 9 grudnia 2026 r. (Dz. U. poz. 1678)",
+   "body": [
+    {
+     "type": "text",
+     "text": "SZEROKOŚĆ STREF KONTROLOWANYCH DLA GAZOCIĄGÓW WYBUDOWANYCH PRZED DNIEM 5 WRZEŚNIA 2013 R. LUB GAZOCIĄGÓW, DLA KTÓRYCH PRZED TYM DNIEM WYDANO POZWOLENIE NA BUDOWĘ Tabela 1. Szerokość stref kontrolowanych gazociągów układanych w ziemi o ciśnieniu gazu powyżej 0,4 MPa do 10,0 MPa wybudowanych przed dniem 12 grudnia 2001 r. lub gazociągów, dla których przed tym dniem wydano pozwolenie na budowę"
+    },
+    {
+     "type": "text",
+     "text": "Ciśnienie nominalne gazociągu [MPa]"
+    },
+    {
+     "type": "text",
+     "text": "powyżej 0,4 do powyżej 1,2 do powyżej 2,5 do 10 1,2 2,5"
+    },
+    {
+     "type": "text",
+     "text": "Średnica nominalna gazociągu [DN] Lp. Rodzaj obiektów terenowych powyżej powyżej powyżej powyżej powyżej do 300 do 300 do 300 300 do 500 do 300 300 800 500 800"
+    },
+    {
+     "type": "text",
+     "text": "Szerokość strefy kontrolowanej [m]"
+    },
+    {
+     "type": "text",
+     "text": "1 2 3 4 5 6 7 8 9 10"
+    },
+    {
+     "type": "text",
+     "text": "Miasta i zespoły wiejskich 1 budynków mieszkalnych 30,0 40,0 40,0 60,0 50,0 100,0 150,0 200,0 o zwartej zabudowie"
+    },
+    {
+     "type": "text",
+     "text": "Budynki użyteczności 2 publicznej i zamieszkania 30,0 50,0 50,0 80,0 70,0 130,0 200,0 200,0 zbiorowego"
+    },
+    {
+     "type": "text",
+     "text": "Budynki mieszkalne zabudowy 3 jednorodzinnej 30,0 40,0 40,0 50,0 40,0 70,0 100,0 150,0 i wielorodzinnej"
+    },
+    {
+     "type": "text",
+     "text": "Wolno stojące budynki 4 niemieszkalne (stodoły, 16,0 20,0 30,0 40,0 30,0 50,0 60,0 80,0 szopy, garaże)"
+    },
+    {
+     "type": "text",
+     "text": "Obiekty zakładów 5 30,0 40,0 40,0 60,0 50,0 100,0 150,0 200,0 przemysłowych"
+    },
+    {
+     "type": "text",
+     "text": "Tory kolejowe magistralne 6 30,0 40,0 40,0 50,0 40,0 100,0 150,0 200,0 pierwszorzędne i drugorzędne"
+    },
+    {
+     "type": "text",
+     "text": "Tory kolejowe znaczenia 7 miejscowego i tory 20,0 30,0 30,0 40,0 30,0 60,0 80,0 100,0 tramwajowe"
+    },
+    {
+     "type": "text",
+     "text": "8 Mosty i wiadukty 30,0 40,0 40,0 60,0 50,0 100,0 150,0 200,0"
+    },
+    {
+     "type": "text",
+     "text": "9 Parkingi dla samochodów 20,0 30,0 40,0 40,0 40,0 60,0 80,0 100,0"
+    },
+    {
+     "type": "text",
+     "text": "10 Wały przeciwpowodziowe 10,0 10,0 10,0 10,0 10,0 10,0 16,0 16,0"
+    },
+    {
+     "type": "text",
+     "text": "Uregulowane rzeki, potoki 11 i rowy melioracyjne lub 10,0 10,0 10,0 10,0 10,0 10,0 16,0 16,0 inne obiekty"
+    },
+    {
+     "type": "text",
+     "text": "Przewody kanalizacyjne, kanały sieci cieplnej, kanalizacja kablowa 12 i wodociągi mające 20,0 20,0 30,0 30,0 30,0 40,0 40,0 50,0 bezpośrednie połączenie z pomieszczeniami dla ludzi i zwierząt 1 2 3 4 5 6 7 8 9 10"
+    },
+    {
+     "type": "text",
+     "text": "Przewody kanalizacyjne, kanały sieci cieplnej, wodociągi, kanalizacja kablowa, kable 13 2,0 6,0 2,0 10,0 10,0 14,0 16,0 16,0 elektroenergetyczne, telekomunikacyjne niemające połączenia z pomieszczeniami dla ludzi i zwierząt"
+    },
+    {
+     "type": "text",
+     "text": "Napowietrzne linie telekomunikacyjne. Napowietrzne linie elektroenergetyczne o napięciu:"
+    },
+    {
+     "type": "tir",
+     "num": "1",
+     "path": "tir_1",
+     "text": "do 1,0 kV 4,0 4,0 4,0 4,0 4,0 4,0 10,0 10,0 14",
+     "children": []
+    },
+    {
+     "type": "tir",
+     "num": "2",
+     "path": "tir_2",
+     "text": "powyżej 1,0 kV do 30,0 kV 10,0 10,0 10,0 10,0 10,0 10,0 20,0 20,0",
+     "children": []
+    },
+    {
+     "type": "tir",
+     "num": "3",
+     "path": "tir_3",
+     "text": "powyżej 30,0 kV do 20,0 20,0 20,0 20,0 20,0 20,0 30,0 30,0 110,0 kV",
+     "children": []
+    },
+    {
+     "type": "tir",
+     "num": "4",
+     "path": "tir_4",
+     "text": "powyżej 110,0 kV 40,0 40,0 40,0 40,0 40,0 40,0 40,0 40,0",
+     "children": [
+      {
+       "type": "text",
+       "text": "Stacje transformatorów elektroenergetycznych o napięciu:"
+      },
+      {
+       "type": "text",
+       "text": "15 – do 15,0 kV 10,0 10,0 10,0 10,0 10,0 10,0 20,0 20,0"
+      }
+     ]
+    },
+    {
+     "type": "tir",
+     "num": "5",
+     "path": "tir_5",
+     "text": "powyżej 15,0 kV 20,0 20,0 20,0 20,0 20,0 20,0 30,0 30,0",
+     "children": []
+    },
+    {
+     "type": "ust",
+     "num": "1",
+     "path": "ust_1",
+     "text": "Szerokość zmniejszoną w stosunku do szerokości stref kontrolowanych można przyjąć, stosując zmniejszenie naprężenia zredukowanego w ściance rury. Jeżeli odległość gazociągu do obiektu terenowego wynosi co najmniej:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "ust_1/pkt_1",
+       "text": "75 % połowy szerokości strefy kontrolowanej – naprężenie zredukowane należy zmniejszyć o 10 %;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "ust_1/pkt_2",
+       "text": "50 % połowy szerokości strefy kontrolowanej – naprężenie zredukowane należy zmniejszyć o 20 %;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "3",
+       "path": "ust_1/pkt_3",
+       "text": "25 % połowy szerokości strefy kontrolowanej – naprężenie zredukowane należy zmniejszyć o 30 %.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "2",
+     "path": "ust_2",
+     "text": "Jeżeli naprężenie zredukowane w ściance rury zostało zmniejszone o 30 %, gazociąg powinien być usytuowany w odległości niemniejszej od obiektu terenowego niż:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "ust_2/pkt_1",
+       "text": "10,0 m dla gazociągów o ciśnieniu nominalnym do 1,2 MPa włącznie i 15,0 m dla gazociągów o ciśnieniu nominalnym większym niż 1,2 MPa;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "ust_2/pkt_2",
+       "text": "5,0 m dla gazociągów o ciśnieniu nominalnym do 2,5 MPa włącznie i 10,0 m dla gazociągów o ciśnieniu nominalnym większym niż 2,5 MPa, pod warunkiem założenia na gazociąg rury ochronnej, kończącej się od obrysu obiektu terenowego w odległości wynoszącej co najmniej 25 % połowy szerokości strefy kontrolowanej, jednak niemniejszej niż 10,0 m dla gazociągów o ciśnieniu nominalnym do 1,2 MPa włącznie i 15,0 m dla gazociągów o ciśnieniu nominalnym większym niż 1,2 MPa. Długość rury ochronnej nie może być większa niż 100,0 m.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "3",
+     "path": "ust_3",
+     "text": "Odległość zmniejszona między gazociągiem a przewodami kanalizacyjnymi i kanałami mającymi bezpośrednie połączenie z pomieszczeniami dla ludzi i zwierząt nie może wynosić mniej niż 8,0 m, pod warunkiem że na całym odcinku gazociągu, dla którego przyjęto odległość zmniejszoną:",
+     "children": [
+      {
+       "type": "pkt",
+       "num": "1",
+       "path": "ust_3/pkt_1",
+       "text": "zmniejszy się naprężenie zredukowane w ściance rury o 30 %;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "2",
+       "path": "ust_3/pkt_2",
+       "text": "sprawdzi się metodami nieniszczącymi wszystkie połączenia spawane;",
+       "children": []
+      },
+      {
+       "type": "pkt",
+       "num": "3",
+       "path": "ust_3/pkt_3",
+       "text": "zastosuje się sączek węchowy liniowy.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "type": "ust",
+     "num": "4",
+     "path": "ust_4",
+     "text": "Odległości zmniejszonych nie stosuje się w odniesieniu do napowietrznych linii elektroenergetycznych o napięciu większym niż 1,0 kV i elektroenergetycznych stacji transformatorowych. Na terenach zabudowanych dopuszcza się przyjęcie odległości zmniejszonej, wynoszącej 25 % połowy szerokości strefy kontrolowanej między skrajnym przewodem linii elektroenergetycznej lub elektroenergetycznej stacji transformatorowej a projektowanym gazociągiem, pod warunkiem zastosowania zmniejszonego naprężenia zredukowanego w ściance rury o 30 %.",
+     "children": [
+      {
+       "type": "text",
+       "text": "Tabela 2. Szerokość stref kontrolowanych dla gazociągów układanych w ziemi o ciśnieniu gazu niewiększym niż 0,4 MPa wybudowanych przed dniem 12 grudnia 2001 r. lub gazociągów, dla których przed tym dniem wydano pozwolenie na budowę"
+      },
+      {
+       "type": "text",
+       "text": "Szerokość strefy kontrolowanej Lp. Rodzaje obiektów terenowych [m]"
+      },
+      {
+       "type": "text",
+       "text": "1 2 3"
+      },
+      {
+       "type": "text",
+       "text": "1 budynki 3,0"
+      },
+      {
+       "type": "text",
+       "text": "2 tory kolejowe magistralne pierwszorzędne i drugorzędne 10,0"
+      },
+      {
+       "type": "text",
+       "text": "3 tory kolejowe znaczenia miejscowego 6,0"
+      },
+      {
+       "type": "text",
+       "text": "4 tory tramwajowe 2,0"
+      },
+      {
+       "type": "text",
+       "text": "przewody kanalizacyjne, kanały sieci cieplnej, wodociągi, kanalizacja 5 kablowa i inne kanały mające połączenie z pomieszczeniami dla ludzi 3,0 i zwierząt"
+      },
+      {
+       "type": "text",
+       "text": "przewody kanalizacyjne, kanały sieci cieplnej, wodociągi, kanalizacja 6 kablowa i inne kanały niemające połączenia z pomieszczeniami dla 2,0 ludzi i zwierząt"
+      },
+      {
+       "type": "text",
+       "text": "kable ziemne elektroenergetyczne o napięciu:"
+      },
+      {
+       "type": "text",
+       "text": "7 – do 15,0 kV 1,0"
+      },
+      {
+       "type": "text",
+       "text": "– powyżej 15,0 kV 2,0"
+      },
+      {
+       "type": "text",
+       "text": "słupy linii elektroenergetycznych o napięciu do 1,0 kV, 8 telekomunikacyjnych i trakcyjnych tramwajowych oraz inne podpory 1,0"
+      },
+      {
+       "type": "text",
+       "text": "napowietrzna linia elektroenergetyczna o napięciu:"
+      },
+      {
+       "type": "tir",
+       "num": "1",
+       "path": "ust_4/tir_1",
+       "text": "do 1,0 kV 1,0",
+       "children": [
+        {
+         "type": "text",
+         "text": "9 – powyżej 1,0 kV do 30,0 kV 8,0"
+        }
+       ]
+      },
+      {
+       "type": "tir",
+       "num": "2",
+       "path": "ust_4/tir_2",
+       "text": "powyżej 30,0 kV do 110,0 kV 16,0",
+       "children": []
+      },
+      {
+       "type": "tir",
+       "num": "3",
+       "path": "ust_4/tir_3",
+       "text": "powyżej 110,0 kV 30,0",
+       "children": []
+      },
+      {
+       "type": "text",
+       "text": "stacje transformatorów elektroenergetycznych o napięciu:"
+      },
+      {
+       "type": "tir",
+       "num": "4",
+       "path": "ust_4/tir_4",
+       "text": "do 15,0 kV, zasilane liniami napowietrznymi 8,0 10 – do 15,0 kV, zasilane kablami 10,0",
+       "children": []
+      },
+      {
+       "type": "tir",
+       "num": "5",
+       "path": "ust_4/tir_5",
+       "text": "powyżej 15,0 kV 20,0",
+       "children": [
+        {
+         "type": "text",
+         "text": "11 drzewa 3,0"
+        },
+        {
+         "type": "text",
+         "text": "Dopuszczalne zmniejszenie stref kontrolowanych między gazociągiem a telekomunikacyjną kanalizacją kablową określają odrębne przepisy."
+        },
+        {
+         "type": "text",
+         "text": "Tabela 3. Szerokość stref kontrolowanych dla gazociągów wybudowanych w okresie od dnia 12 grudnia 2001 r. do dnia 4 września 2013 r. lub gazociągów, dla których w tym okresie wydano pozwolenie na budowę"
+        },
+        {
+         "type": "text",
+         "text": "Maksymalne ciśnienie robocze (MOP) gazociągu"
+        },
+        {
+         "type": "text",
+         "text": "powyżej 0,5 do 10,0 MPa Lp. Średnica nominalna gazociągu [DN] do 0,5 MPa włącznie włącznie"
+        },
+        {
+         "type": "text",
+         "text": "Szerokość strefy kontrolowanej [m]"
+        },
+        {
+         "type": "text",
+         "text": "1 do DN 150 włącznie 4,0"
+        },
+        {
+         "type": "text",
+         "text": "2 powyżej DN 150 do DN 300 włącznie 6,0 1,0 3 powyżej DN 300 do DN 500 włącznie 8,0"
+        },
+        {
+         "type": "text",
+         "text": "4 powyżej DN 500 12,0"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footnotes": {
+  "1": "Minister Energii kieruje działem administracji rządowej – gospodarka surowcami energetycznymi, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie szczegółowego zakresu działania Ministra Energii (Dz. U. poz. 1206).",
+  "2": "Niniejsze rozporządzenie zostało notyfikowane Komisji Europejskiej w dniu 20 lipca 2026 r. pod numerem 2026/0386/PL, zgodnie z § 4 rozporządzenia Rady Ministrów z dnia 23 grudnia 2002 r. w sprawie sposobu funkcjonowania krajowego systemu notyfikacji norm i aktów prawnych (Dz. U. poz. 2039 oraz z 2004 r. poz. 597), które wdraża dyrektywę (UE) 2015/1535 Parlamentu Europejskiego i Rady z dnia 9 września 2015 r. ustanawiającą procedurę udzielania informacji w dziedzinie przepisów technicznych oraz zasad dotyczących usług społeczeństwa informacyjnego (ujednolicenie) (Dz. Urz. UE L 241 z 17.09.2015, str. 1).",
+  "3": "Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Gospodarki z dnia 26 kwietnia 2013 r. w sprawie warunków technicznych, jakim powinny odpowiadać sieci gazowe i ich usytuowanie (Dz. U. poz. 640), które utraciło moc z dniem 21 września 2026 r. zgodnie z art. 66 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami (Dz. U. z 2024 r. poz. 1411)."
+ }
+}
