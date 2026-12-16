@@ -426,7 +426,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | – Prawo zamówień publicznych | [Dz.U. 2026 poz. 793](DU/2026/DU-2026-793.md) | 2026-06-16 | – |
 | – Prawo łowieckie | [Dz.U. 2025 poz. 539](DU/2025/DU-2025-539.md) | 2025-04-24 | – |
 
-## Rozporządzenia (547)
+## Rozporządzenia (550)
 
 | Akt | Najnowszy | Ogłoszony | Wcześniejsze od 2025 r. |
 |---|---|---|---|
@@ -739,6 +739,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Spraw Wewnętrznych i Administracji w sprawie mianowania policjantów na stopnie policyjne | [Dz.U. 2026 poz. 1197](DU/2026/DU-2026-1197.md) | 2026-09-10 | – |
 | Ministra Spraw Wewnętrznych i Administracji w sprawie okresowego opiniowania funkcjonariuszy Straży Granicznej | [Dz.U. 2025 poz. 1151](DU/2025/DU-2025-1151.md) | 2025-08-21 | – |
 | Ministra Spraw Wewnętrznych i Administracji w sprawie oświadczeń o stanie majątkowym funkcjonariuszy Służby Ochrony Państwa | [Dz.U. 2025 poz. 233](DU/2025/DU-2025-233.md) | 2025-02-25 | – |
+| Ministra Spraw Wewnętrznych i Administracji w sprawie pobierania odcisków linii papilarnych oraz wymazów ze śluzówki policzków od funkcjonariuszy i pracowników Policji | [Dz.U. 2026 poz. 1702](DU/2026/DU-2026-1702.md) | 2026-12-15 | – |
 | Ministra Spraw Wewnętrznych i Administracji w sprawie przebiegu służby kandydackiej oraz szczegółowych zasad i trybu opiniowania strażaków w służbie kandydackiej | [Dz.U. 2025 poz. 437](DU/2025/DU-2025-437.md) | 2025-04-04 | – |
 | Ministra Spraw Wewnętrznych i Administracji w sprawie przekazywania do Zakładu Ubezpieczeń Społecznych składek na ubezpieczenia emerytalne i rentowe policjantów zwolnionych ze służby | [Dz.U. 2026 poz. 1071](DU/2026/DU-2026-1071.md) | 2026-08-07 | – |
 | Ministra Spraw Wewnętrznych i Administracji w sprawie rodzaju placówek, do których może być skierowany strażak Państwowej Straży Pożarnej, oraz należności pieniężnych przysługujących w przypadkach skierowania strażaka do szkoły, na przeszkolenie lub na studia | [Dz.U. 2026 poz. 66](DU/2026/DU-2026-66.md) | 2026-01-21 | – |
@@ -758,6 +759,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Spraw Zagranicznych w sprawie obniżonych opłat konsularnych | [Dz.U. 2026 poz. 1367](DU/2026/DU-2026-1367.md) | 2026-10-21 | [Dz.U. 2025 poz. 362](DU/2025/DU-2025-362.md) |
 | Ministra Spraw Zagranicznych w sprawie opłat konsularnych | [Dz.U. 2026 poz. 1298](DU/2026/DU-2026-1298.md) | 2026-10-06 | [Dz.U. 2025 poz. 76](DU/2025/DU-2025-76.md) |
 | Ministra Spraw Zagranicznych w sprawie spisu wyborców sporządzanego i aktualizowanego przez konsula | [Dz.U. 2025 poz. 1477](DU/2025/DU-2025-1477.md) | 2025-10-28 | – |
+| Ministra Spraw Zagranicznych w sprawie wewnętrznej organizacji i trybu pracy Rady do Spraw Polaków poza Granicami Kraju | [Dz.U. 2026 poz. 1701](DU/2026/DU-2026-1701.md) | 2026-12-15 | – |
 | Ministra Spraw Zagranicznych w sprawie wiz oraz dokumentów potwierdzających pełnienie funkcji członków misji dyplomatycznych i urzędów konsularnych państw obcych | [Dz.U. 2026 poz. 1301](DU/2026/DU-2026-1301.md) | 2026-10-07 | – |
 | Ministra Spraw Zagranicznych w sprawie wydawania wiz krajowych cudzoziemcom przebywającym na terytorium Rzeczypospolitej Polskiej | [Dz.U. 2025 poz. 364](DU/2025/DU-2025-364.md) | 2025-03-24 | – |
 | Ministra Spraw Zagranicznych w sprawie zasad wynagradzania i przyznawania innych świadczeń pracownikom Polskiego Instytutu Spraw Międzynarodowych | [Dz.U. 2026 poz. 930](DU/2026/DU-2026-930.md) | 2026-07-10 | – |
@@ -920,6 +922,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Środowiska w sprawie nadania statutu Regionalnej Dyrekcji Ochrony Środowiska w Gdańsku | [Dz.U. 2025 poz. 989](DU/2025/DU-2025-989.md) | 2025-07-24 | – |
 | Ministra Środowiska w sprawie nadania statutu Regionalnej Dyrekcji Ochrony Środowiska w Poznaniu | [Dz.U. 2025 poz. 987](DU/2025/DU-2025-987.md) | 2025-07-24 | – |
 | Ministra Środowiska w sprawie nadania statutu Regionalnej Dyrekcji Ochrony Środowiska w Szczecinie | [Dz.U. 2026 poz. 390](DU/2026/DU-2026-390.md) | 2026-03-24 | – |
+| Ministra Środowiska w sprawie nadania statutu Regionalnej Dyrekcji Ochrony Środowiska w Warszawie | [Dz.U. 2026 poz. 1683](DU/2026/DU-2026-1683.md) | 2026-12-15 | – |
 | Ministra Środowiska w sprawie nadania statutu Regionalnej Dyrekcji Ochrony Środowiska we Wrocławiu | [Dz.U. 2026 poz. 61](DU/2026/DU-2026-61.md) | 2026-01-20 | – |
 | Ministra Środowiska w sprawie nadania statutu Roztoczańskiemu Parkowi Narodowemu z siedzibą w Zwierzyńcu | [Dz.U. 2025 poz. 990](DU/2025/DU-2025-990.md) | 2025-07-24 | – |
 | Ministra Środowiska w sprawie specjalnego obszaru ochrony siedlisk Bobolickie Jeziora Lobeliowe (PLH320001) | [Dz.U. 2025 poz. 1058](DU/2025/DU-2025-1058.md) | 2025-08-04 | – |
