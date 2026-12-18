@@ -153,7 +153,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | o odwróconym kredycie hipotecznym | [Dz.U. 2025 poz. 573](DU/2025/DU-2025-573.md) | 2025-04-30 | – |
 | o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych | [Dz.U. 2025 poz. 592](DU/2025/DU-2025-592.md) | 2025-05-06 | – |
 | o ograniczeniu handlu w niedziele i święta oraz w niektóre inne dni | [Dz.U. 2025 poz. 301](DU/2025/DU-2025-301.md) | 2025-03-11 | – |
-| o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne | [Dz.U. 2025 poz. 499](DU/2025/DU-2025-499.md) | 2025-04-16 | – |
+| o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne | [Dz.U. 2026 poz. 1705](DU/2026/DU-2026-1705.md) | 2026-12-16 | [Dz.U. 2025 poz. 499](DU/2025/DU-2025-499.md) |
 | o opiece nad dziećmi w wieku do lat 3 | [Dz.U. 2025 poz. 798](DU/2025/DU-2025-798.md) | 2025-06-20 | – |
 | o opłacie skarbowej | [Dz.U. 2026 poz. 1395](DU/2026/DU-2026-1395.md) | 2026-10-23 | [Dz.U. 2025 poz. 1154](DU/2025/DU-2025-1154.md) |
 | o opłatach abonamentowych | [Dz.U. 2025 poz. 1585](DU/2025/DU-2025-1585.md) | 2025-11-20 | – |
