@@ -426,7 +426,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | – Prawo zamówień publicznych | [Dz.U. 2026 poz. 793](DU/2026/DU-2026-793.md) | 2026-06-16 | – |
 | – Prawo łowieckie | [Dz.U. 2025 poz. 539](DU/2025/DU-2025-539.md) | 2025-04-24 | – |
 
-## Rozporządzenia (550)
+## Rozporządzenia (551)
 
 | Akt | Najnowszy | Ogłoszony | Wcześniejsze od 2025 r. |
 |---|---|---|---|
@@ -576,6 +576,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie podstaw programowych kształcenia w zawodach szkolnictwa artystycznego | [Dz.U. 2026 poz. 1601](DU/2026/DU-2026-1601.md) | 2026-12-03 | – |
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie procedury podziału i wypłaty wynagrodzenia za użyczanie oraz wyznaczenia w drodze konkursu organizacji zbiorowego zarządzania uprawnionej do podziału i wypłaty tego wynagrodzenia | [Dz.U. 2026 poz. 279](DU/2026/DU-2026-279.md) | 2026-03-06 | – |
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu podziału środków finansowych dla uczelni artystycznych na utrzymanie i rozwój potencjału dydaktycznego, potencjału badawczego oraz na zadania związane z działalnością kulturalną | [Dz.U. 2026 poz. 657](DU/2026/DU-2026-657.md) | 2026-05-19 | – |
+| Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu prowadzenia przez publiczne szkoły i placówki artystyczne dokumentacji przebiegu nauczania, działalności wychowawczej i opiekuńczej oraz rodzajów tej dokumentacji | [Dz.U. 2026 poz. 1717](DU/2026/DU-2026-1717.md) | 2026-12-17 | – |
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie szczegółowego wykazu polskich kosztów kwalifikowalnych, parametrów utworów audiowizualnych oraz dokumentów związanych z przyznawaniem wsparcia finansowego na produkcję audiowizualną przez Polski Instytut Sztuki Filmowej | [Dz.U. 2026 poz. 6](DU/2026/DU-2026-6.md) | 2026-01-07 | – |
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie szczegółowej organizacji publicznych szkół i placówek artystycznych | [Dz.U. 2026 poz. 938](DU/2026/DU-2026-938.md) | 2026-07-14 | – |
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie szczegółowych warunków uzyskiwania dofinansowania realizacji zadań z zakresu kultury, trybu składania wniosków oraz przekazywania środków z Funduszu Promocji Kultury | [Dz.U. 2025 poz. 1570](DU/2025/DU-2025-1570.md) | 2025-11-18 | – |
