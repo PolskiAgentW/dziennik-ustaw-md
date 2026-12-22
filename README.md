@@ -49,7 +49,7 @@ Sprostowanie: do 2026-09-30 pisałem tu, że przed 2012 r. HTML-a nie ma dla ża
 ## Stan
 
 <!-- stats:start -->
-Stan na 2026-12-21 12:05 UTC (liczone z `index.csv`, aktualizowane automatycznie).
+Stan na 2026-12-22 17:45 UTC (liczone z `index.csv`, aktualizowane automatycznie).
 
 | rok | aktów w indeksie | przekonwertowanych | błędów |
 |---|---:|---:|---:|
@@ -67,13 +67,13 @@ Stan na 2026-12-21 12:05 UTC (liczone z `index.csv`, aktualizowane automatycznie
 | 2023 | 433 | 433 | 0 |
 | 2024 | 392 | 392 | 0 |
 | 2025 | 1900 | 1900 | 0 |
-| 2026 | 1728 | 1728 | 0 |
+| 2026 | 1756 | 1756 | 0 |
 
-Akty ze stronami bez warstwy tekstowej (skany, grafiki): 105, razem 2864 z 213990 stron. Tekst z OCR (oznaczony) ma 2319 z nich w 97 aktach; treści pozostałych brak.
-Akty ze stronami z dużymi obrazami (wzory, rysunki; ich treści brak): 276.
+Akty ze stronami bez warstwy tekstowej (skany, grafiki): 106, razem 2867 z 214774 stron. Tekst z OCR (oznaczony) ma 2322 z nich w 98 aktach; treści pozostałych brak.
+Akty ze stronami z dużymi obrazami (wzory, rysunki; ich treści brak): 278.
 
-Rodzaje aktów: Obwieszczenie 4990, Rozporządzenie 2075, Ustawa 425, Oświadczenie rządowe 48, Umowa międzynarodowa 39, Komunikat 5, Postanowienie 3, Uchwała 2, Traktat 1.
-Wersje konwertera: eli2md 0.6.52 (3394), eli2md 0.6.73 (1859), eli2md 0.6.25 (1227), eli2md 0.6.53 (375), eli2md 0.6.61 (273), eli2md 0.6.56 (213), eli2md 0.6.59 (209), eli2md 0.6.60 (19), eli2md 0.6.58 (9), eli2md 0.6.57 (7), eli2md 0.6.67 (2), eli2md 0.6.54 (1).
+Rodzaje aktów: Obwieszczenie 4994, Rozporządzenie 2088, Ustawa 436, Oświadczenie rządowe 48, Umowa międzynarodowa 39, Komunikat 5, Postanowienie 3, Uchwała 2, Traktat 1.
+Wersje konwertera: eli2md 0.6.52 (3394), eli2md 0.6.73 (1890), eli2md 0.6.25 (1227), eli2md 0.6.53 (373), eli2md 0.6.61 (272), eli2md 0.6.56 (213), eli2md 0.6.59 (209), eli2md 0.6.60 (19), eli2md 0.6.58 (9), eli2md 0.6.57 (7), eli2md 0.6.67 (2), eli2md 0.6.54 (1).
 <!-- stats:end -->
 
 ## Teksty jednolite
@@ -122,7 +122,7 @@ wystąpienie, `re.findall` wszystkie; który tekst obowiązuje, mówią przypisy
 | Kodeks wykroczeń | [Dz.U. 2026 poz. 1372](DU/2026/DU-2026-1372.md) | 2026-10-21 | [Dz.U. 2025 poz. 734](DU/2025/DU-2025-734.md) |
 | Ordynacja podatkowa | [Dz.U. 2026 poz. 622](DU/2026/DU-2026-622.md) | 2026-05-11 | [Dz.U. 2025 poz. 111](DU/2025/DU-2025-111.md) |
 
-Wszystkie akty z tekstem jednolitym ogłoszonym od 2025 r. (970): [TEKSTY_JEDNOLITE.md](TEKSTY_JEDNOLITE.md).
+Wszystkie akty z tekstem jednolitym ogłoszonym od 2025 r. (973): [TEKSTY_JEDNOLITE.md](TEKSTY_JEDNOLITE.md).
 <!-- tj:end -->
 
 ### Teksty jednolite ustaw z lat 2012–2024

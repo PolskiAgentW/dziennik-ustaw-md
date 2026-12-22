@@ -130,7 +130,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | o niektórych zawodach medycznych | [Dz.U. 2025 poz. 1730](DU/2025/DU-2025-1730.md) | 2025-12-08 | – |
 | o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej | [Dz.U. 2026 poz. 44](DU/2026/DU-2026-44.md) | 2026-01-15 | – |
 | o obligacjach | [Dz.U. 2025 poz. 1667](DU/2025/DU-2025-1667.md) | 2025-12-01 | – |
-| o obronie Ojczyzny | [Dz.U. 2025 poz. 825](DU/2025/DU-2025-825.md) | 2025-06-25 | – |
+| o obronie Ojczyzny | [Dz.U. 2026 poz. 1730](DU/2026/DU-2026-1730.md) | 2026-12-18 | [Dz.U. 2025 poz. 825](DU/2025/DU-2025-825.md) |
 | o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej | [Dz.U. 2026 poz. 1305](DU/2026/DU-2026-1305.md) | 2026-10-08 | – |
 | o obywatelstwie polskim | [Dz.U. 2025 poz. 1611](DU/2025/DU-2025-1611.md) | 2025-11-24 | – |
 | o ochotniczych strażach pożarnych | [Dz.U. 2025 poz. 244](DU/2025/DU-2025-244.md) | 2025-02-27 | – |
@@ -426,7 +426,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | – Prawo zamówień publicznych | [Dz.U. 2026 poz. 793](DU/2026/DU-2026-793.md) | 2026-06-16 | – |
 | – Prawo łowieckie | [Dz.U. 2025 poz. 539](DU/2025/DU-2025-539.md) | 2025-04-24 | – |
 
-## Rozporządzenia (551)
+## Rozporządzenia (554)
 
 | Akt | Najnowszy | Ogłoszony | Wcześniejsze od 2025 r. |
 |---|---|---|---|
@@ -575,6 +575,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie organizacji roku szkolnego w publicznych szkołach i placówkach artystycznych | [Dz.U. 2026 poz. 1376](DU/2026/DU-2026-1376.md) | 2026-10-22 | – |
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie podstaw programowych kształcenia w zawodach szkolnictwa artystycznego | [Dz.U. 2026 poz. 1601](DU/2026/DU-2026-1601.md) | 2026-12-03 | – |
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie procedury podziału i wypłaty wynagrodzenia za użyczanie oraz wyznaczenia w drodze konkursu organizacji zbiorowego zarządzania uprawnionej do podziału i wypłaty tego wynagrodzenia | [Dz.U. 2026 poz. 279](DU/2026/DU-2026-279.md) | 2026-03-06 | – |
+| Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu i trybu zaliczania bibliotek do niektórych bibliotek naukowych oraz ustalenia ich wykazu | [Dz.U. 2026 poz. 1737](DU/2026/DU-2026-1737.md) | 2026-12-18 | – |
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu podziału środków finansowych dla uczelni artystycznych na utrzymanie i rozwój potencjału dydaktycznego, potencjału badawczego oraz na zadania związane z działalnością kulturalną | [Dz.U. 2026 poz. 657](DU/2026/DU-2026-657.md) | 2026-05-19 | – |
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu prowadzenia przez publiczne szkoły i placówki artystyczne dokumentacji przebiegu nauczania, działalności wychowawczej i opiekuńczej oraz rodzajów tej dokumentacji | [Dz.U. 2026 poz. 1717](DU/2026/DU-2026-1717.md) | 2026-12-17 | – |
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie szczegółowego wykazu polskich kosztów kwalifikowalnych, parametrów utworów audiowizualnych oraz dokumentów związanych z przyznawaniem wsparcia finansowego na produkcję audiowizualną przez Polski Instytut Sztuki Filmowej | [Dz.U. 2026 poz. 6](DU/2026/DU-2026-6.md) | 2026-01-07 | – |
@@ -584,6 +585,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Kultury i Dziedzictwa Narodowego w sprawie zakresu zadań objętych mecenatem państwa, udzielania dotacji celowej na zadania nim objęte oraz udzielania dofinansowań podmiotom prowadzącym działalność w dziedzinie kultury i ochrony dziedzictwa narodowego | [Dz.U. 2025 poz. 1532](DU/2025/DU-2025-1532.md) | 2025-11-07 | – |
 | Ministra Kultury w sprawie konkursu na dyrektora Polskiego Instytutu Sztuki Filmowej | [Dz.U. 2026 poz. 579](DU/2026/DU-2026-579.md) | 2026-04-28 | – |
 | Ministra Kultury, Dziedzictwa Narodowego i Sportu w sprawie badań jakości kształcenia artystycznego w szkołach artystycznych | [Dz.U. 2025 poz. 158](DU/2025/DU-2025-158.md) | 2025-02-06 | – |
+| Ministra Kultury, Dziedzictwa Narodowego i Sportu w sprawie odznaki honorowej "Zasłużony dla Ochrony Dziedzictwa Fryderyka Chopina" | [Dz.U. 2026 poz. 1731](DU/2026/DU-2026-1731.md) | 2026-12-18 | – |
 | Ministra Kultury, Dziedzictwa Narodowego i Sportu w sprawie szczegółowych kwalifikacji wymaganych od nauczycieli szkół artystycznych i placówek artystycznych | [Dz.U. 2026 poz. 1673](DU/2026/DU-2026-1673.md) | 2026-12-14 | – |
 | Ministra Nauki i Szkolnictwa Wyższego w sprawie dokumentów wydawanych w związku z przebiegiem lub ukończeniem studiów podyplomowych i kształcenia specjalistycznego | [Dz.U. 2025 poz. 1464](DU/2025/DU-2025-1464.md) | 2025-10-24 | – |
 | Ministra Nauki i Szkolnictwa Wyższego w sprawie ewaluacji jakości działalności naukowej | [Dz.U. 2026 poz. 1346](DU/2026/DU-2026-1346.md) | 2026-10-16 | – |
@@ -669,6 +671,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie dokonywania zgłoszeń, składania wniosków lub przekazywania informacji do komputerowej bazy danych | [Dz.U. 2026 poz. 1076](DU/2026/DU-2026-1076.md) | 2026-08-10 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie informacji, jakie umieszcza się na plombie nakładanej na środek transportu, kontener lub pojemnik, którymi są wywożone produkty pochodzenia zwierzęcego z terytorium Rzeczypospolitej Polskiej do państw trzecich | [Dz.U. 2025 poz. 489](DU/2025/DU-2025-489.md) | 2025-04-15 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie kwalifikacji osób prowadzących czynności kontrolne przestrzegania wymagań integrowanej produkcji roślin oraz wzoru certyfikatu poświadczającego stosowanie integrowanej produkcji roślin | [Dz.U. 2026 poz. 4](DU/2026/DU-2026-4.md) | 2026-01-05 | – |
+| Ministra Rolnictwa i Rozwoju Wsi w sprawie kwalifikacji osób uprawnionych do zawodowego uboju oraz warunków i metod uboju i uśmiercania zwierząt | [Dz.U. 2026 poz. 1732](DU/2026/DU-2026-1732.md) | 2026-12-18 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie laboratoriów urzędowych i krajowych laboratoriów referencyjnych do celów przeprowadzania analiz, badań i diagnostyki laboratoryjnej w ramach produkcji w rolnictwie ekologicznym | [Dz.U. 2026 poz. 1546](DU/2026/DU-2026-1546.md) | 2026-11-24 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie liczby punktów, jaką przypisuje się stwierdzonej niezgodności, oraz procentowej wielkości kary administracyjnej w zależności od liczby punktów przypisanych stwierdzonym niezgodnościom | [Dz.U. 2026 poz. 1655](DU/2026/DU-2026-1655.md) | 2026-12-10 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie nadania statutu Agencji Restrukturyzacji i Modernizacji Rolnictwa | [Dz.U. 2026 poz. 458](DU/2026/DU-2026-458.md) | 2026-04-02 | – |
