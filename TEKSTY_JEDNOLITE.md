@@ -295,7 +295,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | o służbie cywilnej | [Dz.U. 2026 poz. 590](DU/2026/DU-2026-590.md) | 2026-04-30 | – |
 | o służbie funkcjonariuszy Służby Kontrwywiadu Wojskowego oraz Służby Wywiadu Wojskowego | [Dz.U. 2025 poz. 694](DU/2025/DU-2025-694.md) | 2025-05-28 | – |
 | o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego | [Dz.U. 2026 poz. 157](DU/2026/DU-2026-157.md) | 2026-02-11 | – |
-| o Służbie Ochrony Państwa | [Dz.U. 2025 poz. 34](DU/2025/DU-2025-34.md) | 2025-01-10 | – |
+| o Służbie Ochrony Państwa | [Dz.U. 2026 poz. 1761](DU/2026/DU-2026-1761.md) | 2026-12-22 | [Dz.U. 2025 poz. 34](DU/2025/DU-2025-34.md) |
 | o Służbie Więziennej | [Dz.U. 2026 poz. 1504](DU/2026/DU-2026-1504.md) | 2026-11-16 | [Dz.U. 2025 poz. 1750](DU/2025/DU-2025-1750.md) |
 | o służbie zagranicznej | [Dz.U. 2026 poz. 788](DU/2026/DU-2026-788.md) | 2026-06-16 | – |
 | o towarach paczkowanych | [Dz.U. 2026 poz. 1436](DU/2026/DU-2026-1436.md) | 2026-10-30 | – |
@@ -426,7 +426,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | – Prawo zamówień publicznych | [Dz.U. 2026 poz. 793](DU/2026/DU-2026-793.md) | 2026-06-16 | – |
 | – Prawo łowieckie | [Dz.U. 2025 poz. 539](DU/2025/DU-2025-539.md) | 2025-04-24 | – |
 
-## Rozporządzenia (554)
+## Rozporządzenia (556)
 
 | Akt | Najnowszy | Ogłoszony | Wcześniejsze od 2025 r. |
 |---|---|---|---|
@@ -710,6 +710,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie zastosowań małoobszarowych środka ochrony roślin | [Dz.U. 2025 poz. 1441](DU/2025/DU-2025-1441.md) | 2025-10-22 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie zawartości substancji niepożądanych w paszach | [Dz.U. 2025 poz. 1016](DU/2025/DU-2025-1016.md) | 2025-07-28 | – |
 | Ministra Rolnictwa i Rozwoju Wsi w sprawie środków dopuszczonych do skażania alkoholu etylowego | [Dz.U. 2025 poz. 279](DU/2025/DU-2025-279.md) | 2025-03-07 | – |
+| Ministra Rolnictwa i Rozwoju Wsi w sprawie środków zwalczania Clavibacter sepedonicus oraz Ralstonia solanacearum | [Dz.U. 2026 poz. 1769](DU/2026/DU-2026-1769.md) | 2026-12-22 | – |
 | Ministra Rozwoju i Finansów w sprawie dokumentowania kontroli operacyjnej prowadzonej przez Krajową Administrację Skarbową | [Dz.U. 2025 poz. 728](DU/2025/DU-2025-728.md) | 2025-06-04 | – |
 | Ministra Rozwoju i Finansów w sprawie kryteriów i sposobu przeprowadzania badania i oceny nadzorczej w bankach | [Dz.U. 2026 poz. 148](DU/2026/DU-2026-148.md) | 2026-02-10 | – |
 | Ministra Rozwoju i Finansów w sprawie rachunkowości oraz planów kont dla budżetu państwa, budżetów jednostek samorządu terytorialnego, jednostek budżetowych, samorządowych zakładów budżetowych, państwowych funduszy celowych oraz państwowych jednostek budżetowych mających siedzibę poza granicami Rzeczypospolitej Polskiej | [Dz.U. 2026 poz. 909](DU/2026/DU-2026-909.md) | 2026-07-07 | – |
@@ -744,6 +745,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | Ministra Spraw Wewnętrznych i Administracji w sprawie okresowego opiniowania funkcjonariuszy Straży Granicznej | [Dz.U. 2025 poz. 1151](DU/2025/DU-2025-1151.md) | 2025-08-21 | – |
 | Ministra Spraw Wewnętrznych i Administracji w sprawie oświadczeń o stanie majątkowym funkcjonariuszy Służby Ochrony Państwa | [Dz.U. 2025 poz. 233](DU/2025/DU-2025-233.md) | 2025-02-25 | – |
 | Ministra Spraw Wewnętrznych i Administracji w sprawie pobierania odcisków linii papilarnych oraz wymazów ze śluzówki policzków od funkcjonariuszy i pracowników Policji | [Dz.U. 2026 poz. 1702](DU/2026/DU-2026-1702.md) | 2026-12-15 | – |
+| Ministra Spraw Wewnętrznych i Administracji w sprawie powołania Komisji Heraldycznej | [Dz.U. 2026 poz. 1767](DU/2026/DU-2026-1767.md) | 2026-12-22 | – |
 | Ministra Spraw Wewnętrznych i Administracji w sprawie przebiegu służby kandydackiej oraz szczegółowych zasad i trybu opiniowania strażaków w służbie kandydackiej | [Dz.U. 2025 poz. 437](DU/2025/DU-2025-437.md) | 2025-04-04 | – |
 | Ministra Spraw Wewnętrznych i Administracji w sprawie przekazywania do Zakładu Ubezpieczeń Społecznych składek na ubezpieczenia emerytalne i rentowe policjantów zwolnionych ze służby | [Dz.U. 2026 poz. 1071](DU/2026/DU-2026-1071.md) | 2026-08-07 | – |
 | Ministra Spraw Wewnętrznych i Administracji w sprawie rodzaju placówek, do których może być skierowany strażak Państwowej Straży Pożarnej, oraz należności pieniężnych przysługujących w przypadkach skierowania strażaka do szkoły, na przeszkolenie lub na studia | [Dz.U. 2026 poz. 66](DU/2026/DU-2026-66.md) | 2026-01-21 | – |
