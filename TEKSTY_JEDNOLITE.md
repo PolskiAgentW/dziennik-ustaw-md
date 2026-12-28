@@ -2,7 +2,7 @@
 
 Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odświeżane automatycznie). Nazwa aktu pochodzi z tytułu obwieszczenia. Tekst jednolity podaje stan prawny na dzień wskazany w obwieszczeniu; zmian ogłoszonych później w nim nie ma. Teksty nieoficjalne, wiążący jest PDF.
 
-## Ustawy (419)
+## Ustawy (421)
 
 | Akt | Najnowszy | Ogłoszony | Wcześniejsze od 2025 r. |
 |---|---|---|---|
@@ -163,6 +163,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | o osobach starszych | [Dz.U. 2026 poz. 921](DU/2026/DU-2026-921.md) | 2026-07-08 | – |
 | o osłonach socjalnych dla pracowników sektora elektroenergetycznego i branży górnictwa węgla brunatnego | [Dz.U. 2026 poz. 89](DU/2026/DU-2026-89.md) | 2026-01-27 | – |
 | o paszach | [Dz.U. 2025 poz. 320](DU/2025/DU-2025-320.md) | 2025-03-13 | – |
+| o Państwowej Inspekcji Ochrony Roślin i Nasiennictwa | [Dz.U. 2026 poz. 1770](DU/2026/DU-2026-1770.md) | 2026-12-23 | – |
 | o Państwowej Straży Pożarnej | [Dz.U. 2026 poz. 1473](DU/2026/DU-2026-1473.md) | 2026-11-09 | [Dz.U. 2025 poz. 1312](DU/2025/DU-2025-1312.md) |
 | o Państwowym Instytucie Medycznym Ministerstwa Spraw Wewnętrznych i Administracji | [Dz.U. 2026 poz. 1511](DU/2026/DU-2026-1511.md) | 2026-11-17 | [Dz.U. 2025 poz. 447](DU/2025/DU-2025-447.md) |
 | o Państwowym Ratownictwie Medycznym | [Dz.U. 2026 poz. 141](DU/2026/DU-2026-141.md) | 2026-02-06 | [Dz.U. 2025 poz. 91](DU/2025/DU-2025-91.md) |
@@ -413,6 +414,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | – Prawo o notariacie | [Dz.U. 2026 poz. 614](DU/2026/DU-2026-614.md) | 2026-05-07 | – |
 | – Prawo o postępowaniu przed sądami administracyjnymi | [Dz.U. 2026 poz. 143](DU/2026/DU-2026-143.md) | 2026-02-09 | – |
 | – Prawo o prokuraturze | [Dz.U. 2026 poz. 810](DU/2026/DU-2026-810.md) | 2026-06-19 | – |
+| – Prawo o stowarzyszeniach | [Dz.U. 2026 poz. 1772](DU/2026/DU-2026-1772.md) | 2026-12-23 | – |
 | – Prawo o szkolnictwie wyższym i nauce | [Dz.U. 2026 poz. 1362](DU/2026/DU-2026-1362.md) | 2026-10-21 | – |
 | – Prawo o ustroju sądów wojskowych | [Dz.U. 2025 poz. 1614](DU/2025/DU-2025-1614.md) | 2025-11-25 | – |
 | – Prawo ochrony środowiska | [Dz.U. 2026 poz. 1453](DU/2026/DU-2026-1453.md) | 2026-11-04 | [Dz.U. 2025 poz. 647](DU/2025/DU-2025-647.md) |
