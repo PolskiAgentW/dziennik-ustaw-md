@@ -180,7 +180,7 @@ Najnowszy tekst jednolity każdego aktu w tym zbiorze (z pliku `index.csv`, odś
 | o podatku od wydobycia niektórych kopalin | [Dz.U. 2026 poz. 454](DU/2026/DU-2026-454.md) | 2026-04-02 | – |
 | o podatku rolnym | [Dz.U. 2025 poz. 1344](DU/2025/DU-2025-1344.md) | 2025-10-06 | – |
 | o podstawowej opiece zdrowotnej | [Dz.U. 2025 poz. 515](DU/2025/DU-2025-515.md) | 2025-04-18 | – |
-| o Policji | [Dz.U. 2025 poz. 636](DU/2025/DU-2025-636.md) | 2025-05-15 | – |
+| o Policji | [Dz.U. 2026 poz. 1781](DU/2026/DU-2026-1781.md) | 2026-12-29 | [Dz.U. 2025 poz. 636](DU/2025/DU-2025-636.md) |
 | o Polskiej Agencji Żeglugi Powietrznej | [Dz.U. 2025 poz. 1267](DU/2025/DU-2025-1267.md) | 2025-09-23 | – |
 | o Polskiej Akademii Nauk | [Dz.U. 2026 poz. 168](DU/2026/DU-2026-168.md) | 2026-02-13 | – |
 | o Polskim Bonie Turystycznym | [Dz.U. 2026 poz. 759](DU/2026/DU-2026-759.md) | 2026-06-11 | – |
