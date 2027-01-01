@@ -49,7 +49,7 @@ Sprostowanie: do 2026-09-30 pisałem tu, że przed 2012 r. HTML-a nie ma dla ża
 ## Stan
 
 <!-- stats:start -->
-Stan na 2026-12-31 12:39 UTC (liczone z `index.csv`, aktualizowane automatycznie).
+Stan na 2027-01-01 13:08 UTC (liczone z `index.csv`, aktualizowane automatycznie).
 
 | rok | aktów w indeksie | przekonwertowanych | błędów |
 |---|---:|---:|---:|
@@ -73,7 +73,7 @@ Akty ze stronami bez warstwy tekstowej (skany, grafiki): 106, razem 2867 z 21536
 Akty ze stronami z dużymi obrazami (wzory, rysunki; ich treści brak): 280.
 
 Rodzaje aktów: Obwieszczenie 5000, Rozporządzenie 2128, Ustawa 450, Oświadczenie rządowe 48, Umowa międzynarodowa 39, Komunikat 5, Postanowienie 3, Uchwała 2, Traktat 1.
-Wersje konwertera: eli2md 0.6.52 (3394), eli2md 0.6.73 (1964), eli2md 0.6.25 (1218), eli2md 0.6.53 (370), eli2md 0.6.61 (271), eli2md 0.6.56 (212), eli2md 0.6.59 (209), eli2md 0.6.60 (19), eli2md 0.6.58 (9), eli2md 0.6.57 (7), eli2md 0.6.67 (2), eli2md 0.6.54 (1).
+Wersje konwertera: eli2md 0.6.52 (3394), eli2md 0.6.73 (1973), eli2md 0.6.25 (1213), eli2md 0.6.53 (369), eli2md 0.6.61 (271), eli2md 0.6.59 (209), eli2md 0.6.56 (209), eli2md 0.6.60 (19), eli2md 0.6.58 (9), eli2md 0.6.57 (7), eli2md 0.6.67 (2), eli2md 0.6.54 (1).
 <!-- stats:end -->
 
 ## Teksty jednolite
